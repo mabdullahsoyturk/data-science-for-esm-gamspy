@@ -1,0 +1,1424 @@
+name,bus,carrier,p_nom,marginal_cost
+1 Gas,1,Gas,121.0,50.0
+1 Hard Coal,1,Hard Coal,272.0,25.0
+102 Gas,102,Gas,67.9,50.0
+108 Run of River,108,Run of River,63.1,3.0
+108 Waste,108,Waste,38.0,6.0
+111 Gas,111,Gas,13.5,50.0
+112 Gas,112,Gas,13.5,50.0
+112 Run of River,112,Run of River,11.1,3.0
+114 Hard Coal,114,Hard Coal,19.0,25.0
+115 Brown Coal,115,Brown Coal,4730.0,10.0
+116 Gas,116,Gas,543.3,50.0
+118 Gas,118,Gas,95.0,50.0
+118 Waste,118,Waste,12.0,6.0
+119 Brown Coal,119,Brown Coal,9.3,10.0
+119 Gas,119,Gas,16.9,50.0
+119 Hard Coal,119,Hard Coal,61.5,25.0
+121 Brown Coal,121,Brown Coal,24.6,10.0
+123_220kV Brown Coal,123_220kV,Brown Coal,3455.0,10.0
+123_220kV Gas,123_220kV,Gas,96.5,50.0
+126 Gas,126,Gas,2.0,50.0
+126 Oil,126,Oil,60.0,100.0
+127 Brown Coal,127,Brown Coal,1800.0,10.0
+127 Waste,127,Waste,24.0,6.0
+128_220kV Run of River,128_220kV,Run of River,36.4,3.0
+129_220kV Hard Coal,129_220kV,Hard Coal,61.5,25.0
+12_220kV Gas,12_220kV,Gas,150.0,50.0
+12_220kV Waste,12_220kV,Waste,30.0,6.0
+130 Hard Coal,130,Hard Coal,85.0,25.0
+130 Waste,130,Waste,30.0,6.0
+131 Gas,131,Gas,586.3,50.0
+132 Storage Hydro,132,Storage Hydro,29.0,3.0
+133 Brown Coal,133,Brown Coal,137.0,10.0
+133 Waste,133,Waste,33.4,6.0
+134 Brown Coal,134,Brown Coal,118.0,10.0
+136 Gas,136,Gas,838.0,50.0
+136 Hard Coal,136,Hard Coal,765.0,25.0
+137 Gas,137,Gas,11.4,50.0
+139 Hard Coal,139,Hard Coal,760.0,25.0
+14 Run of River,14,Run of River,27.0,3.0
+140 Gas,140,Gas,11.1,50.0
+141 Gas,141,Gas,64.7,50.0
+142 Gas,142,Gas,9.8,50.0
+142 Hard Coal,142,Hard Coal,449.0,25.0
+145 Brown Coal,145,Brown Coal,75.3,10.0
+145 Gas,145,Gas,536.5,50.0
+145 Other,145,Other,79.8,32.0
+145 Waste,145,Waste,45.1,6.0
+146 Gas,146,Gas,84.0,50.0
+147 Gas,147,Gas,230.0,50.0
+148 Gas,148,Gas,10.2,50.0
+148 Oil,148,Oil,86.2,100.0
+148 Waste,148,Waste,53.7,6.0
+149 Run of River,149,Run of River,128.7,3.0
+150 Gas,150,Gas,15.8,50.0
+153 Waste,153,Waste,12.0,6.0
+155 Waste,155,Waste,12.6,6.0
+156_220kV Brown Coal,156_220kV,Brown Coal,28.9,10.0
+157_220kV Brown Coal,157_220kV,Brown Coal,857.0,10.0
+157_220kV Gas,157_220kV,Gas,22.0,50.0
+16 Gas,16,Gas,11.4,50.0
+160_220kV Hard Coal,160_220kV,Hard Coal,103.0,25.0
+160_220kV Waste,160_220kV,Waste,14.0,6.0
+161 Gas,161,Gas,58.58,50.0
+166 Gas,166,Gas,333.6,50.0
+166 Hard Coal,166,Hard Coal,1324.5,25.0
+167 Gas,167,Gas,26.0,50.0
+167 Run of River,167,Run of River,46.9,3.0
+169 Gas,169,Gas,33.7,50.0
+170 Gas,170,Gas,23.1,50.0
+170 Waste,170,Waste,61.5,6.0
+174 Gas,174,Gas,24.5,50.0
+174 Other,174,Other,38.0,32.0
+175 Hard Coal,175,Hard Coal,95.0,25.0
+175 Other,175,Other,21.0,32.0
+176 Gas,176,Gas,3.3,50.0
+177 Multiple,177,Multiple,32.7,28.0
+178 Gas,178,Gas,9.2,50.0
+178 Storage Hydro,178,Storage Hydro,15.0,3.0
+180 Gas,180,Gas,25.4,50.0
+180 Oil,180,Oil,333.5,100.0
+180 Waste,180,Waste,28.9,6.0
+183 Gas,183,Gas,22.5,50.0
+183 Hard Coal,183,Hard Coal,766.0,25.0
+183 Oil,183,Oil,38.0,100.0
+183 Waste,183,Waste,24.0,6.0
+184_220kV Gas,184_220kV,Gas,22.3,50.0
+185 Waste,185,Waste,33.1,6.0
+188 Gas,188,Gas,274.0,50.0
+18_220kV Gas,18_220kV,Gas,52.8,50.0
+19 Gas,19,Gas,10.6,50.0
+19 Hard Coal,19,Hard Coal,370.0,25.0
+190 Gas,190,Gas,13.4,50.0
+194 Hard Coal,194,Hard Coal,1017.0,25.0
+196 Hard Coal,196,Hard Coal,695.0,25.0
+196 Other,196,Other,700.0,32.0
+197 Run of River,197,Run of River,40.1,3.0
+198 Gas,198,Gas,15.0,50.0
+200 Brown Coal,200,Brown Coal,27.5,10.0
+200 Gas,200,Gas,7.4,50.0
+201_220kV Gas,201_220kV,Gas,58.1,50.0
+202 Gas,202,Gas,1870.1,50.0
+202 Nuclear,202,Nuclear,1329.0,8.0
+203 Gas,203,Gas,20.5,50.0
+204 Hard Coal,204,Hard Coal,310.0,25.0
+205 Gas,205,Gas,417.0,50.0
+209 Hard Coal,209,Hard Coal,26.0,25.0
+21 Gas,21,Gas,127.0,50.0
+21 Hard Coal,21,Hard Coal,194.0,25.0
+21 Waste,21,Waste,16.4,6.0
+210 Waste,210,Waste,14.7,6.0
+211 Hard Coal,211,Hard Coal,721.0,25.0
+211 Waste,211,Waste,11.6,6.0
+212 Run of River,212,Run of River,24.0,3.0
+213 Gas,213,Gas,104.6,50.0
+214 Gas,214,Gas,27.0,50.0
+215 Gas,215,Gas,47.2,50.0
+215 Waste,215,Waste,73.4,6.0
+217 Gas,217,Gas,108.0,50.0
+217 Hard Coal,217,Hard Coal,508.0,25.0
+217 Waste,217,Waste,17.0,6.0
+219 Gas,219,Gas,254.5,50.0
+219 Waste,219,Waste,34.0,6.0
+221 Geothermal,221,Geothermal,7.8,26.0
+222 Gas,222,Gas,99.0,50.0
+223 Gas,223,Gas,87.0,50.0
+224 Other,224,Other,176.1,32.0
+225 Gas,225,Gas,11.6,50.0
+225 Hard Coal,225,Hard Coal,13.4,25.0
+225 Waste,225,Waste,15.0,6.0
+226 Gas,226,Gas,20.0,50.0
+226 Run of River,226,Run of River,0.1,3.0
+227 Run of River,227,Run of River,11.0,3.0
+229 Gas,229,Gas,24.5,50.0
+229 Hard Coal,229,Hard Coal,1958.0,25.0
+22_220kV Oil,22_220kV,Oil,298.5,100.0
+233_220kV Gas,233_220kV,Gas,4.0,50.0
+233_220kV Hard Coal,233_220kV,Hard Coal,20.7,25.0
+235 Other,235,Other,19.7,32.0
+238 Run of River,238,Run of River,12.1,3.0
+239 Gas,239,Gas,800.0,50.0
+240 Gas,240,Gas,126.0,50.0
+245 Hard Coal,245,Hard Coal,61.5,25.0
+246 Hard Coal,246,Hard Coal,510.0,25.0
+247_220kV Oil,247_220kV,Oil,34.5,100.0
+247_220kV Run of River,247_220kV,Run of River,633.2,3.0
+248_220kV Hard Coal,248_220kV,Hard Coal,895.0,25.0
+249 Waste,249,Waste,14.6,6.0
+250_220kV Other,250_220kV,Other,396.6,32.0
+254 Gas,254,Gas,10.7,50.0
+255 Run of River,255,Run of River,84.8,3.0
+258 Gas,258,Gas,32.0,50.0
+258 Other,258,Other,28.0,32.0
+260 Hard Coal,260,Hard Coal,138.5,25.0
+266 Gas,266,Gas,59.9,50.0
+266 Oil,266,Oil,92.8,100.0
+266 Run of River,266,Run of River,214.0,3.0
+266 Waste,266,Waste,9.0,6.0
+26_220kV Nuclear,26_220kV,Nuclear,1410.0,8.0
+270 Gas,270,Gas,50.0,50.0
+275 Gas,275,Gas,42.0,50.0
+275 Other,275,Other,100.0,32.0
+275 Waste,275,Waste,12.5,6.0
+276 Hard Coal,276,Hard Coal,110.0,25.0
+276 Run of River,276,Run of River,16.0,3.0
+279_220kV Brown Coal,279_220kV,Brown Coal,90.8,10.0
+28 Hard Coal,28,Hard Coal,260.0,25.0
+28 Oil,28,Oil,101.0,100.0
+28 Run of River,28,Run of River,311.8,3.0
+281_220kV Gas,281_220kV,Gas,74.0,50.0
+282_220kV Oil,282_220kV,Oil,17.0,100.0
+285 Gas,285,Gas,18.1,50.0
+287 Gas,287,Gas,64.0,50.0
+288 Hard Coal,288,Hard Coal,18.5,25.0
+289 Gas,289,Gas,33.4,50.0
+289 Hard Coal,289,Hard Coal,794.0,25.0
+290 Waste,290,Waste,15.7,6.0
+291 Brown Coal,291,Brown Coal,1105.0,10.0
+292_220kV Brown Coal,292_220kV,Brown Coal,20.3,10.0
+292_220kV Gas,292_220kV,Gas,216.0,50.0
+292_220kV Waste,292_220kV,Waste,59.0,6.0
+294 Gas,294,Gas,13.5,50.0
+294 Waste,294,Waste,11.2,6.0
+295 Gas,295,Gas,119.0,50.0
+295 Hard Coal,295,Hard Coal,43.3,25.0
+298 Gas,298,Gas,37.5,50.0
+299 Hard Coal,299,Hard Coal,690.0,25.0
+3 Run of River,3,Run of River,18.8,3.0
+301 Gas,301,Gas,13.0,50.0
+302 Brown Coal,302,Brown Coal,33.5,10.0
+302 Gas,302,Gas,128.0,50.0
+302 Other,302,Other,56.0,32.0
+302 Storage Hydro,302,Storage Hydro,79.0,3.0
+302 Waste,302,Waste,14.7,6.0
+304 Gas,304,Gas,34.2,50.0
+304 Oil,304,Oil,24.8,100.0
+305 Nuclear,305,Nuclear,1310.0,8.0
+305 Oil,305,Oil,136.0,100.0
+308_220kV Gas,308_220kV,Gas,27.4,50.0
+308_220kV Nuclear,308_220kV,Nuclear,1275.0,8.0
+30_220kV Run of River,30_220kV,Run of River,3.0,3.0
+31 Gas,31,Gas,195.4,50.0
+310 Hard Coal,310,Hard Coal,778.0,25.0
+313 Brown Coal,313,Brown Coal,875.0,10.0
+315_220kV Run of River,315_220kV,Run of River,77.4,3.0
+316 Gas,316,Gas,75.8,50.0
+316 Waste,316,Waste,10.0,6.0
+318 Run of River,318,Run of River,62.7,3.0
+320 Gas,320,Gas,9.8,50.0
+321 Gas,321,Gas,0.2,50.0
+321 Waste,321,Waste,13.6,6.0
+322_220kV Gas,322_220kV,Gas,85.1,50.0
+323 Gas,323,Gas,12.9,50.0
+326 Gas,326,Gas,319.8,50.0
+327 Gas,327,Gas,26.9,50.0
+328 Run of River,328,Run of River,36.5,3.0
+329 Run of River,329,Run of River,50.0,3.0
+329 Storage Hydro,329,Storage Hydro,500.0,3.0
+32_220kV Gas,32_220kV,Gas,109.1,50.0
+33 Gas,33,Gas,31.8,50.0
+330 Nuclear,330,Nuclear,1410.0,8.0
+330 Run of River,330,Run of River,35.8,3.0
+331 Gas,331,Gas,227.0,50.0
+331 Run of River,331,Run of River,217.5,3.0
+331 Waste,331,Waste,12.5,6.0
+332_220kV Gas,332_220kV,Gas,97.9,50.0
+332_220kV Run of River,332_220kV,Run of River,25.2,3.0
+335 Gas,335,Gas,54.0,50.0
+336_220kV Gas,336_220kV,Gas,52.8,50.0
+336_220kV Run of River,336_220kV,Run of River,89.0,3.0
+337 Gas,337,Gas,13.4,50.0
+337 Run of River,337,Run of River,80.1,3.0
+338_220kV Waste,338_220kV,Waste,54.0,6.0
+34 Hard Coal,34,Hard Coal,757.0,25.0
+34 Oil,34,Oil,56.0,100.0
+340 Gas,340,Gas,299.6,50.0
+340 Storage Hydro,340,Storage Hydro,82.5,3.0
+341 Brown Coal,341,Brown Coal,134.0,10.0
+341 Gas,341,Gas,159.0,50.0
+341 Oil,341,Oil,111.0,100.0
+341 Other,341,Other,42.7,32.0
+341 Waste,341,Waste,58.0,6.0
+342 Gas,342,Gas,19.5,50.0
+344 Gas,344,Gas,69.95,50.0
+347 Gas,347,Gas,211.0,50.0
+347 Hard Coal,347,Hard Coal,89.0,25.0
+347 Oil,347,Oil,327.0,100.0
+348 Gas,348,Gas,458.9,50.0
+350 Gas,350,Gas,18.6,50.0
+351_220kV Other,351_220kV,Other,23.3,32.0
+351_220kV Run of River,351_220kV,Run of River,63.7,3.0
+351_220kV Waste,351_220kV,Waste,25.5,6.0
+352 Hard Coal,352,Hard Coal,472.0,25.0
+352 Oil,352,Oil,46.0,100.0
+352 Run of River,352,Run of River,73.3,3.0
+353_220kV Gas,353_220kV,Gas,1391.0,50.0
+353_220kV Run of River,353_220kV,Run of River,23.3,3.0
+354 Gas,354,Gas,540.5,50.0
+354 Hard Coal,354,Hard Coal,333.0,25.0
+354 Waste,354,Waste,40.0,6.0
+358 Hard Coal,358,Hard Coal,318.0,25.0
+36 Gas,36,Gas,11.06,50.0
+36 Hard Coal,36,Hard Coal,280.0,25.0
+360_220kV Gas,360_220kV,Gas,42.0,50.0
+360_220kV Hard Coal,360_220kV,Hard Coal,779.0,25.0
+360_220kV Waste,360_220kV,Waste,16.0,6.0
+362_220kV Run of River,362_220kV,Run of River,79.5,3.0
+363 Other,363,Other,16.0,32.0
+364 Waste,364,Waste,11.6,6.0
+365 Gas,365,Gas,81.8,50.0
+365 Hard Coal,365,Hard Coal,688.0,25.0
+365 Waste,365,Waste,36.0,6.0
+367 Nuclear,367,Nuclear,1402.0,8.0
+370 Brown Coal,370,Brown Coal,56.8,10.0
+370 Other,370,Other,85.0,32.0
+373 Run of River,373,Run of River,25.0,3.0
+374 Gas,374,Gas,100.2,50.0
+374 Hard Coal,374,Hard Coal,725.0,25.0
+376 Geothermal,376,Geothermal,0.6,26.0
+376 Hard Coal,376,Hard Coal,875.0,25.0
+377 Waste,377,Waste,11.0,6.0
+378 Gas,378,Gas,260.44,50.0
+378 Hard Coal,378,Hard Coal,769.0,25.0
+37_220kV Gas,37_220kV,Gas,52.0,50.0
+37_220kV Nuclear,37_220kV,Nuclear,1360.0,8.0
+37_220kV Waste,37_220kV,Waste,58.4,6.0
+380 Gas,380,Gas,250.0,50.0
+380 Waste,380,Waste,22.5,6.0
+382_220kV Gas,382_220kV,Gas,122.0,50.0
+382_220kV Waste,382_220kV,Waste,20.7,6.0
+383 Waste,383,Waste,24.4,6.0
+385_220kV Gas,385_220kV,Gas,58.4,50.0
+385_220kV Hard Coal,385_220kV,Hard Coal,24.8,25.0
+385_220kV Oil,385_220kV,Oil,0.5,100.0
+386 Gas,386,Gas,23.0,50.0
+39 Gas,39,Gas,2299.3,50.0
+390 Gas,390,Gas,1001.3,50.0
+390 Hard Coal,390,Hard Coal,17.4,25.0
+390 Waste,390,Waste,18.0,6.0
+394 Gas,394,Gas,26.5,50.0
+395 Gas,395,Gas,490.0,50.0
+396 Nuclear,396,Nuclear,2572.0,8.0
+398 Oil,398,Oil,87.0,100.0
+399 Gas,399,Gas,35.1,50.0
+399 Waste,399,Waste,9.5,6.0
+40 Run of River,40,Run of River,48.0,3.0
+401 Gas,401,Gas,31.0,50.0
+402 Oil,402,Oil,88.0,100.0
+402 Run of River,402,Run of River,60.0,3.0
+402 Storage Hydro,402,Storage Hydro,158.0,3.0
+403_220kV Run of River,403_220kV,Run of River,19.0,3.0
+404_220kV Run of River,404_220kV,Run of River,24.0,3.0
+405 Gas,405,Gas,56.0,50.0
+405 Run of River,405,Run of River,84.6,3.0
+409 Gas,409,Gas,8.5,50.0
+409 Hard Coal,409,Hard Coal,112.6,25.0
+409 Oil,409,Oil,69.9,100.0
+409 Waste,409,Waste,19.5,6.0
+410 Run of River,410,Run of River,20.1,3.0
+414 Gas,414,Gas,193.7,50.0
+417 Run of River,417,Run of River,137.3,3.0
+418 Run of River,418,Run of River,66.0,3.0
+421_220kV Waste,421_220kV,Waste,67.3,6.0
+422 Gas,422,Gas,13.5,50.0
+423 Run of River,423,Run of River,36.8,3.0
+424 Oil,424,Oil,70.0,100.0
+425 Other,425,Other,288.5,32.0
+426 Gas,426,Gas,32.4,50.0
+428 Brown Coal,428,Brown Coal,74.0,10.0
+429 Gas,429,Gas,112.1,50.0
+429 Hard Coal,429,Hard Coal,12.0,25.0
+43 Gas,43,Gas,196.0,50.0
+43 Waste,43,Waste,17.0,6.0
+430 Brown Coal,430,Brown Coal,38.5,10.0
+433 Gas,433,Gas,15.6,50.0
+434 Run of River,434,Run of River,12.8,3.0
+434 Storage Hydro,434,Storage Hydro,124.0,3.0
+435 Brown Coal,435,Brown Coal,164.0,10.0
+438 Run of River,438,Run of River,146.0,3.0
+439 Gas,439,Gas,11.7,50.0
+44 Waste,44,Waste,26.0,6.0
+440 Other,440,Other,17.0,32.0
+441 Gas,441,Gas,182.0,50.0
+441 Hard Coal,441,Hard Coal,61.5,25.0
+442 Gas,442,Gas,26.5,50.0
+444 Gas,444,Gas,430.0,50.0
+445 Run of River,445,Run of River,217.1,3.0
+446 Gas,446,Gas,14.7,50.0
+447 Gas,447,Gas,75.0,50.0
+45 Gas,45,Gas,296.0,50.0
+45 Geothermal,45,Geothermal,23.1,26.0
+451 Run of River,451,Run of River,104.4,3.0
+453 Run of River,453,Run of River,30.0,3.0
+455 Gas,455,Gas,16.9,50.0
+456 Run of River,456,Run of River,0.1,3.0
+457 Waste,457,Waste,29.6,6.0
+463 Gas,463,Gas,25.8,50.0
+464 Gas,464,Gas,51.9,50.0
+464 Oil,464,Oil,66.3,100.0
+464 Run of River,464,Run of River,25.4,3.0
+465 Gas,465,Gas,35.0,50.0
+465 Oil,465,Oil,80.0,100.0
+468 Gas,468,Gas,17.5,50.0
+468 Hard Coal,468,Hard Coal,79.0,25.0
+468 Oil,468,Oil,4.8,100.0
+468 Waste,468,Waste,16.0,6.0
+47 Gas,47,Gas,444.0,50.0
+47 Run of River,47,Run of River,31.7,3.0
+474 Gas,474,Gas,390.0,50.0
+475 Oil,475,Oil,250.6,100.0
+478 Gas,478,Gas,95.0,50.0
+484 Gas,484,Gas,65.0,50.0
+484 Other,484,Other,6.0,32.0
+484 Run of River,484,Run of River,66.7,3.0
+484 Storage Hydro,484,Storage Hydro,45.5,3.0
+485 Run of River,485,Run of River,26.5,3.0
+486 Hard Coal,486,Hard Coal,138.5,25.0
+486 Oil,486,Oil,11.4,100.0
+487 Brown Coal,487,Brown Coal,875.0,10.0
+487 Oil,487,Oil,11.4,100.0
+49 Brown Coal,49,Brown Coal,352.0,10.0
+49 Hard Coal,49,Hard Coal,66.0,25.0
+49 Waste,49,Waste,37.5,6.0
+492 Hard Coal,492,Hard Coal,54.0,25.0
+492 Waste,492,Waste,56.9,6.0
+495 Hard Coal,495,Hard Coal,147.0,25.0
+51 Storage Hydro,51,Storage Hydro,20.0,3.0
+52_220kV Gas,52_220kV,Gas,390.0,50.0
+52_220kV Hard Coal,52_220kV,Hard Coal,1347.0,25.0
+56_220kV Gas,56_220kV,Gas,11.7,50.0
+58 Gas,58,Gas,52.5,50.0
+58 Hard Coal,58,Hard Coal,26.9,25.0
+59 Hard Coal,59,Hard Coal,324.0,25.0
+5_220kV Run of River,5_220kV,Run of River,4.6,3.0
+61_220kV Gas,61_220kV,Gas,334.0,50.0
+61_220kV Hard Coal,61_220kV,Hard Coal,350.0,25.0
+62 Hard Coal,62,Hard Coal,119.0,25.0
+62 Run of River,62,Run of River,9.9,3.0
+62 Waste,62,Waste,44.0,6.0
+63 Brown Coal,63,Brown Coal,465.0,10.0
+63 Run of River,63,Run of River,22.0,3.0
+64 Run of River,64,Run of River,11.2,3.0
+65 Run of River,65,Run of River,164.5,3.0
+66 Run of River,66,Run of River,5.1,3.0
+67 Gas,67,Gas,14.8,50.0
+67 Hard Coal,67,Hard Coal,300.0,25.0
+67 Oil,67,Oil,88.0,100.0
+67 Other,67,Other,150.0,32.0
+67 Storage Hydro,67,Storage Hydro,392.0,3.0
+67 Waste,67,Waste,33.0,6.0
+68_220kV Run of River,68_220kV,Run of River,4.2,3.0
+69_220kV Gas,69_220kV,Gas,11.5,50.0
+69_220kV Waste,69_220kV,Waste,18.8,6.0
+70 Gas,70,Gas,423.0,50.0
+70 Waste,70,Waste,15.6,6.0
+71 Brown Coal,71,Brown Coal,49.0,10.0
+71 Gas,71,Gas,161.1,50.0
+71 Waste,71,Waste,9.9,6.0
+72 Brown Coal,72,Brown Coal,900.0,10.0
+72 Gas,72,Gas,151.0,50.0
+72 Oil,72,Oil,120.0,100.0
+74_220kV Gas,74_220kV,Gas,122.0,50.0
+74_220kV Waste,74_220kV,Waste,23.3,6.0
+75 Brown Coal,75,Brown Coal,49.0,10.0
+77 Gas,77,Gas,5.3,50.0
+79 Brown Coal,79,Brown Coal,750.0,10.0
+79 Waste,79,Waste,18.7,6.0
+81 Brown Coal,81,Brown Coal,2835.0,10.0
+81 Other,81,Other,124.5,32.0
+83 Brown Coal,83,Brown Coal,750.0,10.0
+83 Other,83,Other,53.6,32.0
+84 Hard Coal,84,Hard Coal,323.0,25.0
+87_220kV Gas,87_220kV,Gas,138.7,50.0
+87_220kV Hard Coal,87_220kV,Hard Coal,175.9,25.0
+87_220kV Multiple,87_220kV,Multiple,120.0,28.0
+88 Gas,88,Gas,39.8,50.0
+89 Other,89,Other,606.0,32.0
+92 Gas,92,Gas,66.0,50.0
+94_220kV Geothermal,94_220kV,Geothermal,0.2,26.0
+95_220kV Gas,95_220kV,Gas,24.3,50.0
+99_220kV Gas,99_220kV,Gas,113.6,50.0
+99_220kV Hard Coal,99_220kV,Hard Coal,655.6,25.0
+218 Wind Offshore,218,Wind Offshore,48.3,0.0
+221 Wind Offshore,221,Wind Offshore,400.0,0.0
+270 Wind Offshore,270,Wind Offshore,60.0,0.0
+271 Wind Offshore,271,Wind Offshore,1018.0,0.0
+22_220kV Wind Offshore,22_220kV,Wind Offshore,1447.2,0.0
+1 Wind Onshore,1,Wind Onshore,153.510391124,0.0
+3 Wind Onshore,3,Wind Onshore,50.1645064777,0.0
+4 Wind Onshore,4,Wind Onshore,84.2627790573,0.0
+6 Wind Onshore,6,Wind Onshore,49.8864693272,0.0
+7 Wind Onshore,7,Wind Onshore,67.2230767625,0.0
+8 Wind Onshore,8,Wind Onshore,94.6840441287,0.0
+9 Wind Onshore,9,Wind Onshore,85.7985253848,0.0
+11 Wind Onshore,11,Wind Onshore,132.724113719,0.0
+14 Wind Onshore,14,Wind Onshore,0.0641793580921,0.0
+16 Wind Onshore,16,Wind Onshore,204.187623515,0.0
+17 Wind Onshore,17,Wind Onshore,52.7005296089,0.0
+19 Wind Onshore,19,Wind Onshore,6.03553849736,0.0
+21 Wind Onshore,21,Wind Onshore,36.1635315924,0.0
+23 Wind Onshore,23,Wind Onshore,61.8362042365,0.0
+25 Wind Onshore,25,Wind Onshore,106.787062956,0.0
+27 Wind Onshore,27,Wind Onshore,13.0295812923,0.0
+28 Wind Onshore,28,Wind Onshore,71.6568833062,0.0
+29 Wind Onshore,29,Wind Onshore,293.755374959,0.0
+31 Wind Onshore,31,Wind Onshore,52.7816062429,0.0
+33 Wind Onshore,33,Wind Onshore,304.429780208,0.0
+34 Wind Onshore,34,Wind Onshore,20.6686903142,0.0
+35 Wind Onshore,35,Wind Onshore,16.3680870699,0.0
+36 Wind Onshore,36,Wind Onshore,273.855776496,0.0
+38 Wind Onshore,38,Wind Onshore,2.8560689855,0.0
+39 Wind Onshore,39,Wind Onshore,603.943953043,0.0
+40 Wind Onshore,40,Wind Onshore,426.979978559,0.0
+41 Wind Onshore,41,Wind Onshore,1055.73517403,0.0
+43 Wind Onshore,43,Wind Onshore,414.871332023,0.0
+44 Wind Onshore,44,Wind Onshore,10.3516315814,0.0
+45 Wind Onshore,45,Wind Onshore,161.862596706,0.0
+47 Wind Onshore,47,Wind Onshore,2.87856145665,0.0
+48 Wind Onshore,48,Wind Onshore,8.67091627581,0.0
+49 Wind Onshore,49,Wind Onshore,209.786523699,0.0
+50 Wind Onshore,50,Wind Onshore,339.421642565,0.0
+51 Wind Onshore,51,Wind Onshore,134.399019048,0.0
+53 Wind Onshore,53,Wind Onshore,32.6535257613,0.0
+54 Wind Onshore,54,Wind Onshore,5.00902220665,0.0
+55 Wind Onshore,55,Wind Onshore,3.19075884669,0.0
+57 Wind Onshore,57,Wind Onshore,0.788599328058,0.0
+58 Wind Onshore,58,Wind Onshore,4.32869590283,0.0
+59 Wind Onshore,59,Wind Onshore,112.606432525,0.0
+60 Wind Onshore,60,Wind Onshore,77.81765048,0.0
+62 Wind Onshore,62,Wind Onshore,153.592985662,0.0
+63 Wind Onshore,63,Wind Onshore,15.7834481687,0.0
+64 Wind Onshore,64,Wind Onshore,2.29550964638,0.0
+65 Wind Onshore,65,Wind Onshore,26.1200405137,0.0
+66 Wind Onshore,66,Wind Onshore,34.4132463542,0.0
+67 Wind Onshore,67,Wind Onshore,72.3279923602,0.0
+70 Wind Onshore,70,Wind Onshore,132.149983123,0.0
+71 Wind Onshore,71,Wind Onshore,405.642114881,0.0
+72 Wind Onshore,72,Wind Onshore,510.054159155,0.0
+73 Wind Onshore,73,Wind Onshore,633.681488492,0.0
+75 Wind Onshore,75,Wind Onshore,602.719370584,0.0
+76 Wind Onshore,76,Wind Onshore,113.714399398,0.0
+77 Wind Onshore,77,Wind Onshore,225.599169646,0.0
+79 Wind Onshore,79,Wind Onshore,116.66596966,0.0
+80 Wind Onshore,80,Wind Onshore,36.7824924762,0.0
+81 Wind Onshore,81,Wind Onshore,384.449592248,0.0
+82 Wind Onshore,82,Wind Onshore,89.1408968614,0.0
+83 Wind Onshore,83,Wind Onshore,45.7938996393,0.0
+84 Wind Onshore,84,Wind Onshore,54.0020322251,0.0
+85 Wind Onshore,85,Wind Onshore,155.605297616,0.0
+88 Wind Onshore,88,Wind Onshore,3.75903786416,0.0
+89 Wind Onshore,89,Wind Onshore,0.20495144136,0.0
+90 Wind Onshore,90,Wind Onshore,84.5061198676,0.0
+91 Wind Onshore,91,Wind Onshore,4.60112152773,0.0
+92 Wind Onshore,92,Wind Onshore,71.0254994175,0.0
+93 Wind Onshore,93,Wind Onshore,290.937197757,0.0
+97 Wind Onshore,97,Wind Onshore,0.0266961326966,0.0
+98 Wind Onshore,98,Wind Onshore,83.9306653156,0.0
+101 Wind Onshore,101,Wind Onshore,350.979987644,0.0
+102 Wind Onshore,102,Wind Onshore,245.381700655,0.0
+103 Wind Onshore,103,Wind Onshore,0.206918168218,0.0
+108 Wind Onshore,108,Wind Onshore,2.17859329378,0.0
+109 Wind Onshore,109,Wind Onshore,2.28979314118,0.0
+110 Wind Onshore,110,Wind Onshore,76.2216146438,0.0
+111 Wind Onshore,111,Wind Onshore,320.42275108,0.0
+112 Wind Onshore,112,Wind Onshore,0.778210370106,0.0
+113 Wind Onshore,113,Wind Onshore,1.65455712572,0.0
+114 Wind Onshore,114,Wind Onshore,89.637993199,0.0
+115 Wind Onshore,115,Wind Onshore,69.5342899494,0.0
+116 Wind Onshore,116,Wind Onshore,3.53636055719,0.0
+118 Wind Onshore,118,Wind Onshore,13.4468885109,0.0
+119 Wind Onshore,119,Wind Onshore,50.5752781935,0.0
+121 Wind Onshore,121,Wind Onshore,32.6011423992,0.0
+122 Wind Onshore,122,Wind Onshore,90.7925410198,0.0
+126 Wind Onshore,126,Wind Onshore,8.72501236524,0.0
+127 Wind Onshore,127,Wind Onshore,43.2540231528,0.0
+130 Wind Onshore,130,Wind Onshore,2.41600145539,0.0
+131 Wind Onshore,131,Wind Onshore,0.540589207054,0.0
+132 Wind Onshore,132,Wind Onshore,1.46288325395,0.0
+133 Wind Onshore,133,Wind Onshore,1.46433600229,0.0
+134 Wind Onshore,134,Wind Onshore,1.28828304343,0.0
+135 Wind Onshore,135,Wind Onshore,25.8188993015,0.0
+136 Wind Onshore,136,Wind Onshore,29.1548929719,0.0
+137 Wind Onshore,137,Wind Onshore,105.296621064,0.0
+139 Wind Onshore,139,Wind Onshore,3.06138955244,0.0
+140 Wind Onshore,140,Wind Onshore,4.73874713717,0.0
+141 Wind Onshore,141,Wind Onshore,1.02575387048,0.0
+142 Wind Onshore,142,Wind Onshore,2.8970783132,0.0
+144 Wind Onshore,144,Wind Onshore,0.359496708924,0.0
+145 Wind Onshore,145,Wind Onshore,0.719596947326,0.0
+146 Wind Onshore,146,Wind Onshore,0.508453122526,0.0
+147 Wind Onshore,147,Wind Onshore,8.11781937714,0.0
+148 Wind Onshore,148,Wind Onshore,0.402699751377,0.0
+149 Wind Onshore,149,Wind Onshore,3.669011551,0.0
+150 Wind Onshore,150,Wind Onshore,1.25427791149,0.0
+151 Wind Onshore,151,Wind Onshore,19.8227688711,0.0
+152 Wind Onshore,152,Wind Onshore,28.389456755,0.0
+153 Wind Onshore,153,Wind Onshore,119.464559856,0.0
+154 Wind Onshore,154,Wind Onshore,1.21573343643,0.0
+155 Wind Onshore,155,Wind Onshore,25.239356261,0.0
+158 Wind Onshore,158,Wind Onshore,52.5273816031,0.0
+161 Wind Onshore,161,Wind Onshore,175.889627208,0.0
+162 Wind Onshore,162,Wind Onshore,0.861317127693,0.0
+163 Wind Onshore,163,Wind Onshore,45.7037068059,0.0
+164 Wind Onshore,164,Wind Onshore,17.6455290289,0.0
+166 Wind Onshore,166,Wind Onshore,8.55678386233,0.0
+167 Wind Onshore,167,Wind Onshore,3.62255952466,0.0
+168 Wind Onshore,168,Wind Onshore,13.0361134479,0.0
+169 Wind Onshore,169,Wind Onshore,0.116517735693,0.0
+170 Wind Onshore,170,Wind Onshore,0.0687883675101,0.0
+171 Wind Onshore,171,Wind Onshore,0.160624563218,0.0
+172 Wind Onshore,172,Wind Onshore,0.609451340471,0.0
+173 Wind Onshore,173,Wind Onshore,16.0223344728,0.0
+174 Wind Onshore,174,Wind Onshore,4.35414698006,0.0
+175 Wind Onshore,175,Wind Onshore,1.04303990751,0.0
+176 Wind Onshore,176,Wind Onshore,13.4980870092,0.0
+177 Wind Onshore,177,Wind Onshore,238.377761372,0.0
+178 Wind Onshore,178,Wind Onshore,25.2633910944,0.0
+179 Wind Onshore,179,Wind Onshore,502.409178069,0.0
+180 Wind Onshore,180,Wind Onshore,330.031939735,0.0
+181 Wind Onshore,181,Wind Onshore,285.625411508,0.0
+182 Wind Onshore,182,Wind Onshore,57.1885789685,0.0
+183 Wind Onshore,183,Wind Onshore,83.2771628571,0.0
+185 Wind Onshore,185,Wind Onshore,5.05377980991,0.0
+186 Wind Onshore,186,Wind Onshore,1.34577448661,0.0
+187 Wind Onshore,187,Wind Onshore,2.72184505996,0.0
+188 Wind Onshore,188,Wind Onshore,0.265989546307,0.0
+189 Wind Onshore,189,Wind Onshore,9.02988478213,0.0
+190 Wind Onshore,190,Wind Onshore,3.58404269875,0.0
+192 Wind Onshore,192,Wind Onshore,254.253327175,0.0
+193 Wind Onshore,193,Wind Onshore,1.26008164224,0.0
+194 Wind Onshore,194,Wind Onshore,0.855454008484,0.0
+196 Wind Onshore,196,Wind Onshore,0.232219951161,0.0
+197 Wind Onshore,197,Wind Onshore,27.8740104664,0.0
+198 Wind Onshore,198,Wind Onshore,3.16799906488,0.0
+199 Wind Onshore,199,Wind Onshore,1.30629298198,0.0
+200 Wind Onshore,200,Wind Onshore,0.688544563034,0.0
+202 Wind Onshore,202,Wind Onshore,85.7395569744,0.0
+203 Wind Onshore,203,Wind Onshore,99.3195792397,0.0
+204 Wind Onshore,204,Wind Onshore,38.2225747563,0.0
+205 Wind Onshore,205,Wind Onshore,4.21900521504,0.0
+206 Wind Onshore,206,Wind Onshore,11.3439712953,0.0
+207 Wind Onshore,207,Wind Onshore,38.9163677331,0.0
+208 Wind Onshore,208,Wind Onshore,9.81457352728,0.0
+209 Wind Onshore,209,Wind Onshore,179.712741143,0.0
+210 Wind Onshore,210,Wind Onshore,20.2618052811,0.0
+211 Wind Onshore,211,Wind Onshore,220.533673307,0.0
+212 Wind Onshore,212,Wind Onshore,73.0794126745,0.0
+213 Wind Onshore,213,Wind Onshore,21.4545687721,0.0
+214 Wind Onshore,214,Wind Onshore,2.39995325631,0.0
+215 Wind Onshore,215,Wind Onshore,8.98603573294,0.0
+216 Wind Onshore,216,Wind Onshore,0.202358992327,0.0
+217 Wind Onshore,217,Wind Onshore,160.697955702,0.0
+218 Wind Onshore,218,Wind Onshore,90.5922662203,0.0
+219 Wind Onshore,219,Wind Onshore,39.8191571163,0.0
+221 Wind Onshore,221,Wind Onshore,201.421956418,0.0
+222 Wind Onshore,222,Wind Onshore,56.0124084149,0.0
+223 Wind Onshore,223,Wind Onshore,25.1666668423,0.0
+224 Wind Onshore,224,Wind Onshore,49.892379932,0.0
+225 Wind Onshore,225,Wind Onshore,182.623255886,0.0
+226 Wind Onshore,226,Wind Onshore,47.5418211266,0.0
+227 Wind Onshore,227,Wind Onshore,0.548842797786,0.0
+228 Wind Onshore,228,Wind Onshore,3.80689419028,0.0
+229 Wind Onshore,229,Wind Onshore,3.57545259247,0.0
+230 Wind Onshore,230,Wind Onshore,2.24203138868,0.0
+234 Wind Onshore,234,Wind Onshore,1.26826084243,0.0
+235 Wind Onshore,235,Wind Onshore,9.02599008132,0.0
+237 Wind Onshore,237,Wind Onshore,18.0052285695,0.0
+238 Wind Onshore,238,Wind Onshore,91.1718882891,0.0
+239 Wind Onshore,239,Wind Onshore,57.3427040317,0.0
+240 Wind Onshore,240,Wind Onshore,4.50590653785,0.0
+241 Wind Onshore,241,Wind Onshore,2.25296531835,0.0
+242 Wind Onshore,242,Wind Onshore,67.7544693336,0.0
+245 Wind Onshore,245,Wind Onshore,35.8716168147,0.0
+246 Wind Onshore,246,Wind Onshore,0.980482439128,0.0
+249 Wind Onshore,249,Wind Onshore,12.3395302249,0.0
+253 Wind Onshore,253,Wind Onshore,30.5978493741,0.0
+254 Wind Onshore,254,Wind Onshore,593.230436463,0.0
+255 Wind Onshore,255,Wind Onshore,211.057769317,0.0
+256 Wind Onshore,256,Wind Onshore,3.806101238,0.0
+257 Wind Onshore,257,Wind Onshore,160.523777952,0.0
+258 Wind Onshore,258,Wind Onshore,34.9314811298,0.0
+259 Wind Onshore,259,Wind Onshore,3.98285835666,0.0
+260 Wind Onshore,260,Wind Onshore,17.4828066828,0.0
+262 Wind Onshore,262,Wind Onshore,3.02136730179,0.0
+265 Wind Onshore,265,Wind Onshore,51.2442219887,0.0
+266 Wind Onshore,266,Wind Onshore,1.68127574154,0.0
+268 Wind Onshore,268,Wind Onshore,33.5547803098,0.0
+269 Wind Onshore,269,Wind Onshore,75.0750875274,0.0
+270 Wind Onshore,270,Wind Onshore,575.368279546,0.0
+271 Wind Onshore,271,Wind Onshore,101.139399875,0.0
+273 Wind Onshore,273,Wind Onshore,9.0373397227,0.0
+274 Wind Onshore,274,Wind Onshore,82.2250352232,0.0
+275 Wind Onshore,275,Wind Onshore,14.6054088834,0.0
+276 Wind Onshore,276,Wind Onshore,188.691049163,0.0
+277 Wind Onshore,277,Wind Onshore,2.26770583626,0.0
+278 Wind Onshore,278,Wind Onshore,339.510510359,0.0
+280 Wind Onshore,280,Wind Onshore,385.361595031,0.0
+283 Wind Onshore,283,Wind Onshore,27.074037541,0.0
+284 Wind Onshore,284,Wind Onshore,83.0798418272,0.0
+285 Wind Onshore,285,Wind Onshore,323.472536333,0.0
+286 Wind Onshore,286,Wind Onshore,8.0808958712,0.0
+287 Wind Onshore,287,Wind Onshore,57.1278247463,0.0
+288 Wind Onshore,288,Wind Onshore,21.8333957759,0.0
+289 Wind Onshore,289,Wind Onshore,91.9582753388,0.0
+290 Wind Onshore,290,Wind Onshore,76.1351770479,0.0
+291 Wind Onshore,291,Wind Onshore,30.8305188023,0.0
+293 Wind Onshore,293,Wind Onshore,23.4043450629,0.0
+294 Wind Onshore,294,Wind Onshore,14.887727285,0.0
+295 Wind Onshore,295,Wind Onshore,64.502694254,0.0
+296 Wind Onshore,296,Wind Onshore,82.2786953613,0.0
+297 Wind Onshore,297,Wind Onshore,3.81841924681,0.0
+298 Wind Onshore,298,Wind Onshore,15.0918417045,0.0
+299 Wind Onshore,299,Wind Onshore,88.9528798809,0.0
+300 Wind Onshore,300,Wind Onshore,235.487328921,0.0
+301 Wind Onshore,301,Wind Onshore,109.288718785,0.0
+302 Wind Onshore,302,Wind Onshore,20.1687166138,0.0
+304 Wind Onshore,304,Wind Onshore,201.699554501,0.0
+305 Wind Onshore,305,Wind Onshore,0.524108115665,0.0
+306 Wind Onshore,306,Wind Onshore,0.352420710612,0.0
+309 Wind Onshore,309,Wind Onshore,82.0353612917,0.0
+310 Wind Onshore,310,Wind Onshore,6.65472673495,0.0
+311 Wind Onshore,311,Wind Onshore,119.710848522,0.0
+313 Wind Onshore,313,Wind Onshore,39.469005702,0.0
+314 Wind Onshore,314,Wind Onshore,3.4294999088,0.0
+316 Wind Onshore,316,Wind Onshore,5.10582944022,0.0
+318 Wind Onshore,318,Wind Onshore,38.9505114335,0.0
+319 Wind Onshore,319,Wind Onshore,47.3717915205,0.0
+320 Wind Onshore,320,Wind Onshore,1.23166024502,0.0
+321 Wind Onshore,321,Wind Onshore,2.16920079779,0.0
+323 Wind Onshore,323,Wind Onshore,53.0956287692,0.0
+324 Wind Onshore,324,Wind Onshore,99.0752999943,0.0
+325 Wind Onshore,325,Wind Onshore,25.6556410363,0.0
+326 Wind Onshore,326,Wind Onshore,65.61125218,0.0
+327 Wind Onshore,327,Wind Onshore,170.437781001,0.0
+328 Wind Onshore,328,Wind Onshore,0.00434449024199,0.0
+329 Wind Onshore,329,Wind Onshore,0.626493907051,0.0
+330 Wind Onshore,330,Wind Onshore,2.51245968177,0.0
+331 Wind Onshore,331,Wind Onshore,4.36303730827,0.0
+333 Wind Onshore,333,Wind Onshore,1297.76442825,0.0
+335 Wind Onshore,335,Wind Onshore,28.4263216809,0.0
+337 Wind Onshore,337,Wind Onshore,2.93704756536,0.0
+339 Wind Onshore,339,Wind Onshore,17.8722009047,0.0
+340 Wind Onshore,340,Wind Onshore,93.1996278632,0.0
+341 Wind Onshore,341,Wind Onshore,148.402692339,0.0
+342 Wind Onshore,342,Wind Onshore,184.14923543,0.0
+343 Wind Onshore,343,Wind Onshore,4.90197409828,0.0
+344 Wind Onshore,344,Wind Onshore,98.2933506333,0.0
+345 Wind Onshore,345,Wind Onshore,41.6820737696,0.0
+346 Wind Onshore,346,Wind Onshore,2.40210740929,0.0
+347 Wind Onshore,347,Wind Onshore,5.39742965672,0.0
+348 Wind Onshore,348,Wind Onshore,5.87366595854,0.0
+349 Wind Onshore,349,Wind Onshore,27.3564890353,0.0
+350 Wind Onshore,350,Wind Onshore,177.778741548,0.0
+352 Wind Onshore,352,Wind Onshore,4.01460326021,0.0
+354 Wind Onshore,354,Wind Onshore,2.15820669618,0.0
+355 Wind Onshore,355,Wind Onshore,23.74405048,0.0
+356 Wind Onshore,356,Wind Onshore,60.8633036939,0.0
+357 Wind Onshore,357,Wind Onshore,4.87729945362,0.0
+358 Wind Onshore,358,Wind Onshore,4.33551577107,0.0
+359 Wind Onshore,359,Wind Onshore,9.59431935716,0.0
+361 Wind Onshore,361,Wind Onshore,0.00456719955131,0.0
+363 Wind Onshore,363,Wind Onshore,1.82701375341,0.0
+364 Wind Onshore,364,Wind Onshore,0.298940300013,0.0
+365 Wind Onshore,365,Wind Onshore,3.27832133929,0.0
+366 Wind Onshore,366,Wind Onshore,3.34909004921,0.0
+367 Wind Onshore,367,Wind Onshore,1.64588987762,0.0
+368 Wind Onshore,368,Wind Onshore,11.8540035349,0.0
+369 Wind Onshore,369,Wind Onshore,262.264924035,0.0
+370 Wind Onshore,370,Wind Onshore,30.8367475842,0.0
+371 Wind Onshore,371,Wind Onshore,12.0039872819,0.0
+372 Wind Onshore,372,Wind Onshore,7.87902661745,0.0
+373 Wind Onshore,373,Wind Onshore,2.75749675502,0.0
+374 Wind Onshore,374,Wind Onshore,23.9585741942,0.0
+375 Wind Onshore,375,Wind Onshore,1.95633185604,0.0
+376 Wind Onshore,376,Wind Onshore,17.7082761196,0.0
+377 Wind Onshore,377,Wind Onshore,20.7585904677,0.0
+378 Wind Onshore,378,Wind Onshore,0.161123144974,0.0
+379 Wind Onshore,379,Wind Onshore,0.929763183455,0.0
+380 Wind Onshore,380,Wind Onshore,199.111908709,0.0
+381 Wind Onshore,381,Wind Onshore,13.0632583963,0.0
+383 Wind Onshore,383,Wind Onshore,90.4975589655,0.0
+386 Wind Onshore,386,Wind Onshore,56.928865333,0.0
+387 Wind Onshore,387,Wind Onshore,50.7968954699,0.0
+388 Wind Onshore,388,Wind Onshore,16.0633432056,0.0
+389 Wind Onshore,389,Wind Onshore,218.675423603,0.0
+390 Wind Onshore,390,Wind Onshore,30.1310283897,0.0
+392 Wind Onshore,392,Wind Onshore,0.289238434706,0.0
+393 Wind Onshore,393,Wind Onshore,26.2930875243,0.0
+394 Wind Onshore,394,Wind Onshore,45.6502535882,0.0
+395 Wind Onshore,395,Wind Onshore,1.21534084768,0.0
+396 Wind Onshore,396,Wind Onshore,3.306939311,0.0
+397 Wind Onshore,397,Wind Onshore,29.7730350488,0.0
+398 Wind Onshore,398,Wind Onshore,121.31240995,0.0
+399 Wind Onshore,399,Wind Onshore,0.832524410153,0.0
+400 Wind Onshore,400,Wind Onshore,10.0864820071,0.0
+401 Wind Onshore,401,Wind Onshore,70.0983272434,0.0
+402 Wind Onshore,402,Wind Onshore,205.513321072,0.0
+405 Wind Onshore,405,Wind Onshore,0.734589478908,0.0
+406 Wind Onshore,406,Wind Onshore,1.10210758817,0.0
+409 Wind Onshore,409,Wind Onshore,0.226056957693,0.0
+410 Wind Onshore,410,Wind Onshore,3.97118800864,0.0
+411 Wind Onshore,411,Wind Onshore,214.719214758,0.0
+412 Wind Onshore,412,Wind Onshore,414.115976321,0.0
+414 Wind Onshore,414,Wind Onshore,22.7079271365,0.0
+415 Wind Onshore,415,Wind Onshore,42.3523424512,0.0
+416 Wind Onshore,416,Wind Onshore,0.0949711377878,0.0
+417 Wind Onshore,417,Wind Onshore,0.0159577330889,0.0
+418 Wind Onshore,418,Wind Onshore,0.837260326848,0.0
+422 Wind Onshore,422,Wind Onshore,2.1470467446e-08,0.0
+423 Wind Onshore,423,Wind Onshore,0.147716007334,0.0
+424 Wind Onshore,424,Wind Onshore,1.68832442006,0.0
+425 Wind Onshore,425,Wind Onshore,73.4862311837,0.0
+426 Wind Onshore,426,Wind Onshore,56.4599127019,0.0
+427 Wind Onshore,427,Wind Onshore,0.247292713667,0.0
+428 Wind Onshore,428,Wind Onshore,70.6335891308,0.0
+429 Wind Onshore,429,Wind Onshore,17.1359833072,0.0
+430 Wind Onshore,430,Wind Onshore,63.2071733464,0.0
+431 Wind Onshore,431,Wind Onshore,79.1072159825,0.0
+432 Wind Onshore,432,Wind Onshore,0.0361579458313,0.0
+433 Wind Onshore,433,Wind Onshore,0.0610682185031,0.0
+434 Wind Onshore,434,Wind Onshore,0.000455522242349,0.0
+435 Wind Onshore,435,Wind Onshore,1.22999224722,0.0
+436 Wind Onshore,436,Wind Onshore,43.8638910737,0.0
+437 Wind Onshore,437,Wind Onshore,3.29824335081,0.0
+438 Wind Onshore,438,Wind Onshore,7.96885916892,0.0
+439 Wind Onshore,439,Wind Onshore,0.343307573159,0.0
+440 Wind Onshore,440,Wind Onshore,81.7672084659,0.0
+441 Wind Onshore,441,Wind Onshore,192.966587575,0.0
+442 Wind Onshore,442,Wind Onshore,35.2002569935,0.0
+443 Wind Onshore,443,Wind Onshore,108.220145939,0.0
+444 Wind Onshore,444,Wind Onshore,61.2238159146,0.0
+445 Wind Onshore,445,Wind Onshore,176.213655222,0.0
+446 Wind Onshore,446,Wind Onshore,234.376272084,0.0
+447 Wind Onshore,447,Wind Onshore,246.029905672,0.0
+448 Wind Onshore,448,Wind Onshore,0.805984486427,0.0
+449 Wind Onshore,449,Wind Onshore,1.21335617518,0.0
+451 Wind Onshore,451,Wind Onshore,1.01257029068,0.0
+452 Wind Onshore,452,Wind Onshore,138.839906457,0.0
+453 Wind Onshore,453,Wind Onshore,109.821439285,0.0
+454 Wind Onshore,454,Wind Onshore,4.66913458007,0.0
+455 Wind Onshore,455,Wind Onshore,0.124454538855,0.0
+456 Wind Onshore,456,Wind Onshore,0.673857688536,0.0
+457 Wind Onshore,457,Wind Onshore,3.4935608962,0.0
+459 Wind Onshore,459,Wind Onshore,0.928187582185,0.0
+460 Wind Onshore,460,Wind Onshore,0.213536185243,0.0
+461 Wind Onshore,461,Wind Onshore,3.73281623771,0.0
+462 Wind Onshore,462,Wind Onshore,0.521719224928,0.0
+463 Wind Onshore,463,Wind Onshore,19.3063857702,0.0
+464 Wind Onshore,464,Wind Onshore,1.37650939265,0.0
+465 Wind Onshore,465,Wind Onshore,1.0778860584,0.0
+466 Wind Onshore,466,Wind Onshore,0.073776456668,0.0
+467 Wind Onshore,467,Wind Onshore,0.0261115323765,0.0
+468 Wind Onshore,468,Wind Onshore,25.0845450748,0.0
+469 Wind Onshore,469,Wind Onshore,2.77964085133,0.0
+470 Wind Onshore,470,Wind Onshore,17.8681570236,0.0
+471 Wind Onshore,471,Wind Onshore,1.29719736092,0.0
+472 Wind Onshore,472,Wind Onshore,89.339497458,0.0
+473 Wind Onshore,473,Wind Onshore,26.3289024862,0.0
+474 Wind Onshore,474,Wind Onshore,119.651672188,0.0
+475 Wind Onshore,475,Wind Onshore,134.800517856,0.0
+476 Wind Onshore,476,Wind Onshore,29.5508022611,0.0
+477 Wind Onshore,477,Wind Onshore,10.763986748,0.0
+478 Wind Onshore,478,Wind Onshore,0.211614489114,0.0
+479 Wind Onshore,479,Wind Onshore,41.0786982606,0.0
+480 Wind Onshore,480,Wind Onshore,12.0197862477,0.0
+481 Wind Onshore,481,Wind Onshore,37.466518157,0.0
+482 Wind Onshore,482,Wind Onshore,39.3953665018,0.0
+483 Wind Onshore,483,Wind Onshore,5.98760147471,0.0
+484 Wind Onshore,484,Wind Onshore,5.67979087386,0.0
+485 Wind Onshore,485,Wind Onshore,25.9924891673,0.0
+486 Wind Onshore,486,Wind Onshore,7.45450093216,0.0
+487 Wind Onshore,487,Wind Onshore,7.95800152789,0.0
+488 Wind Onshore,488,Wind Onshore,0.00131066478912,0.0
+489 Wind Onshore,489,Wind Onshore,88.2646125587,0.0
+490 Wind Onshore,490,Wind Onshore,33.260903116,0.0
+491 Wind Onshore,491,Wind Onshore,1.39975698126,0.0
+492 Wind Onshore,492,Wind Onshore,6.97236853525,0.0
+493 Wind Onshore,493,Wind Onshore,4.73049465924,0.0
+494 Wind Onshore,494,Wind Onshore,1.93101668749,0.0
+495 Wind Onshore,495,Wind Onshore,219.092115221,0.0
+2_220kV Wind Onshore,2_220kV,Wind Onshore,21.3664022656,0.0
+5_220kV Wind Onshore,5_220kV,Wind Onshore,68.762601706,0.0
+10_220kV Wind Onshore,10_220kV,Wind Onshore,480.698670974,0.0
+12_220kV Wind Onshore,12_220kV,Wind Onshore,334.885742705,0.0
+13_220kV Wind Onshore,13_220kV,Wind Onshore,13.279826168,0.0
+15_220kV Wind Onshore,15_220kV,Wind Onshore,0.0342484524703,0.0
+18_220kV Wind Onshore,18_220kV,Wind Onshore,227.66202248,0.0
+20_220kV Wind Onshore,20_220kV,Wind Onshore,12.0589307388,0.0
+22_220kV Wind Onshore,22_220kV,Wind Onshore,1289.24118792,0.0
+24_220kV Wind Onshore,24_220kV,Wind Onshore,99.4400143411,0.0
+26_220kV Wind Onshore,26_220kV,Wind Onshore,86.7132172475,0.0
+30_220kV Wind Onshore,30_220kV,Wind Onshore,98.4341164973,0.0
+32_220kV Wind Onshore,32_220kV,Wind Onshore,238.321957679,0.0
+37_220kV Wind Onshore,37_220kV,Wind Onshore,392.815157911,0.0
+42_220kV Wind Onshore,42_220kV,Wind Onshore,99.1031638333,0.0
+46_220kV Wind Onshore,46_220kV,Wind Onshore,0.833608678014,0.0
+52_220kV Wind Onshore,52_220kV,Wind Onshore,0.171578405746,0.0
+56_220kV Wind Onshore,56_220kV,Wind Onshore,0.715522464707,0.0
+61_220kV Wind Onshore,61_220kV,Wind Onshore,103.00507623,0.0
+68_220kV Wind Onshore,68_220kV,Wind Onshore,8.98169605456,0.0
+69_220kV Wind Onshore,69_220kV,Wind Onshore,25.0367994661,0.0
+74_220kV Wind Onshore,74_220kV,Wind Onshore,758.547933152,0.0
+78_220kV Wind Onshore,78_220kV,Wind Onshore,89.4774107804,0.0
+86_220kV Wind Onshore,86_220kV,Wind Onshore,7.52357781345,0.0
+87_220kV Wind Onshore,87_220kV,Wind Onshore,95.4376729474,0.0
+94_220kV Wind Onshore,94_220kV,Wind Onshore,59.2568089536,0.0
+95_220kV Wind Onshore,95_220kV,Wind Onshore,68.1988383832,0.0
+96_220kV Wind Onshore,96_220kV,Wind Onshore,24.0689205783,0.0
+99_220kV Wind Onshore,99_220kV,Wind Onshore,64.9377498058,0.0
+100_220kV Wind Onshore,100_220kV,Wind Onshore,155.126607127,0.0
+104_220kV Wind Onshore,104_220kV,Wind Onshore,0.654438393951,0.0
+105_220kV Wind Onshore,105_220kV,Wind Onshore,50.0548224713,0.0
+106_220kV Wind Onshore,106_220kV,Wind Onshore,2.00267243918,0.0
+107_220kV Wind Onshore,107_220kV,Wind Onshore,0.246199309224,0.0
+117_220kV Wind Onshore,117_220kV,Wind Onshore,5.30905864691,0.0
+120_220kV Wind Onshore,120_220kV,Wind Onshore,101.498472549,0.0
+123_220kV Wind Onshore,123_220kV,Wind Onshore,17.9517371195,0.0
+124_220kV Wind Onshore,124_220kV,Wind Onshore,2.40268588876,0.0
+125_220kV Wind Onshore,125_220kV,Wind Onshore,0.711206857594,0.0
+128_220kV Wind Onshore,128_220kV,Wind Onshore,218.884211419,0.0
+129_220kV Wind Onshore,129_220kV,Wind Onshore,5.2999386857,0.0
+138_220kV Wind Onshore,138_220kV,Wind Onshore,5.68501661608,0.0
+143_220kV Wind Onshore,143_220kV,Wind Onshore,2.09615495407,0.0
+156_220kV Wind Onshore,156_220kV,Wind Onshore,23.7891713059,0.0
+157_220kV Wind Onshore,157_220kV,Wind Onshore,65.0074668763,0.0
+159_220kV Wind Onshore,159_220kV,Wind Onshore,78.9652647132,0.0
+160_220kV Wind Onshore,160_220kV,Wind Onshore,159.165074052,0.0
+165_220kV Wind Onshore,165_220kV,Wind Onshore,11.9801821685,0.0
+184_220kV Wind Onshore,184_220kV,Wind Onshore,8.36260839263,0.0
+191_220kV Wind Onshore,191_220kV,Wind Onshore,1.39894761524,0.0
+195_220kV Wind Onshore,195_220kV,Wind Onshore,0.390879959804,0.0
+201_220kV Wind Onshore,201_220kV,Wind Onshore,250.480113476,0.0
+220_220kV Wind Onshore,220_220kV,Wind Onshore,12.1229743482,0.0
+231_220kV Wind Onshore,231_220kV,Wind Onshore,0.0358333813701,0.0
+232_220kV Wind Onshore,232_220kV,Wind Onshore,5.59260608432,0.0
+233_220kV Wind Onshore,233_220kV,Wind Onshore,18.681964382,0.0
+236_220kV Wind Onshore,236_220kV,Wind Onshore,0.0531461245219,0.0
+247_220kV Wind Onshore,247_220kV,Wind Onshore,17.5108302983,0.0
+248_220kV Wind Onshore,248_220kV,Wind Onshore,3.59964866908,0.0
+250_220kV Wind Onshore,250_220kV,Wind Onshore,0.0299096483521,0.0
+251_220kV Wind Onshore,251_220kV,Wind Onshore,0.563547347789,0.0
+252_220kV Wind Onshore,252_220kV,Wind Onshore,2.89934039102,0.0
+261_220kV Wind Onshore,261_220kV,Wind Onshore,1.14291745916,0.0
+264_220kV Wind Onshore,264_220kV,Wind Onshore,5.56985592836,0.0
+267_220kV Wind Onshore,267_220kV,Wind Onshore,0.118937830652,0.0
+272_220kV Wind Onshore,272_220kV,Wind Onshore,782.463701225,0.0
+279_220kV Wind Onshore,279_220kV,Wind Onshore,84.6228380201,0.0
+281_220kV Wind Onshore,281_220kV,Wind Onshore,229.927503412,0.0
+282_220kV Wind Onshore,282_220kV,Wind Onshore,83.5571752494,0.0
+292_220kV Wind Onshore,292_220kV,Wind Onshore,404.486732631,0.0
+303_220kV Wind Onshore,303_220kV,Wind Onshore,66.9207172853,0.0
+307_220kV Wind Onshore,307_220kV,Wind Onshore,0.000282085714083,0.0
+308_220kV Wind Onshore,308_220kV,Wind Onshore,89.0700055742,0.0
+312_220kV Wind Onshore,312_220kV,Wind Onshore,105.800801794,0.0
+315_220kV Wind Onshore,315_220kV,Wind Onshore,2.28667590888,0.0
+317_220kV Wind Onshore,317_220kV,Wind Onshore,0.15481733758,0.0
+322_220kV Wind Onshore,322_220kV,Wind Onshore,8.16533291814,0.0
+332_220kV Wind Onshore,332_220kV,Wind Onshore,0.938928397166,0.0
+334_220kV Wind Onshore,334_220kV,Wind Onshore,45.9721869349,0.0
+336_220kV Wind Onshore,336_220kV,Wind Onshore,188.822835863,0.0
+338_220kV Wind Onshore,338_220kV,Wind Onshore,26.7659131433,0.0
+351_220kV Wind Onshore,351_220kV,Wind Onshore,56.406717084,0.0
+353_220kV Wind Onshore,353_220kV,Wind Onshore,15.4380419165,0.0
+360_220kV Wind Onshore,360_220kV,Wind Onshore,0.065259330574,0.0
+362_220kV Wind Onshore,362_220kV,Wind Onshore,0.0051931708536,0.0
+382_220kV Wind Onshore,382_220kV,Wind Onshore,107.008141438,0.0
+384_220kV Wind Onshore,384_220kV,Wind Onshore,155.221920322,0.0
+385_220kV Wind Onshore,385_220kV,Wind Onshore,64.1300521047,0.0
+391_220kV Wind Onshore,391_220kV,Wind Onshore,23.0517859404,0.0
+403_220kV Wind Onshore,403_220kV,Wind Onshore,0.0277114755375,0.0
+404_220kV Wind Onshore,404_220kV,Wind Onshore,0.00632964140695,0.0
+413_220kV Wind Onshore,413_220kV,Wind Onshore,0.0288099331934,0.0
+421_220kV Wind Onshore,421_220kV,Wind Onshore,1.28680397051,0.0
+450_220kV Wind Onshore,450_220kV,Wind Onshore,0.670542049842,0.0
+458_220kV Wind Onshore,458_220kV,Wind Onshore,0.0465395074554,0.0
+1 Solar,1,Solar,79.6742560609,0.0
+3 Solar,3,Solar,31.1791155392,0.0
+4 Solar,4,Solar,40.212665684,0.0
+6 Solar,6,Solar,20.3045209459,0.0
+7 Solar,7,Solar,26.1592506043,0.0
+8 Solar,8,Solar,68.4254026128,0.0
+9 Solar,9,Solar,44.4785577653,0.0
+11 Solar,11,Solar,103.998682344,0.0
+14 Solar,14,Solar,41.3867255852,0.0
+16 Solar,16,Solar,84.3780121085,0.0
+17 Solar,17,Solar,79.0551550636,0.0
+19 Solar,19,Solar,183.821408516,0.0
+21 Solar,21,Solar,37.3790334569,0.0
+23 Solar,23,Solar,37.369338741,0.0
+25 Solar,25,Solar,29.5166073047,0.0
+27 Solar,27,Solar,8.93177879641,0.0
+28 Solar,28,Solar,39.2614503805,0.0
+29 Solar,29,Solar,99.7401656585,0.0
+31 Solar,31,Solar,130.774402129,0.0
+33 Solar,33,Solar,201.766962889,0.0
+34 Solar,34,Solar,4.16018945038,0.0
+35 Solar,35,Solar,3.42991713565,0.0
+36 Solar,36,Solar,50.2879465505,0.0
+38 Solar,38,Solar,14.7886688836,0.0
+39 Solar,39,Solar,121.437125869,0.0
+40 Solar,40,Solar,185.545127919,0.0
+41 Solar,41,Solar,255.443429575,0.0
+43 Solar,43,Solar,362.597919288,0.0
+44 Solar,44,Solar,21.273778898,0.0
+45 Solar,45,Solar,77.0174857744,0.0
+47 Solar,47,Solar,5.21471479441,0.0
+48 Solar,48,Solar,9.57649096897,0.0
+49 Solar,49,Solar,54.0354709189,0.0
+50 Solar,50,Solar,92.4802821362,0.0
+51 Solar,51,Solar,155.333413197,0.0
+53 Solar,53,Solar,103.86577437,0.0
+54 Solar,54,Solar,40.3763462646,0.0
+55 Solar,55,Solar,25.9902423186,0.0
+57 Solar,57,Solar,24.6223726015,0.0
+58 Solar,58,Solar,112.609207037,0.0
+59 Solar,59,Solar,86.3959417736,0.0
+60 Solar,60,Solar,19.1273788624,0.0
+62 Solar,62,Solar,61.8883512149,0.0
+63 Solar,63,Solar,106.233906737,0.0
+64 Solar,64,Solar,58.2728200809,0.0
+65 Solar,65,Solar,12.8393796824,0.0
+66 Solar,66,Solar,358.676350566,0.0
+67 Solar,67,Solar,29.5317709447,0.0
+70 Solar,70,Solar,89.3005966177,0.0
+71 Solar,71,Solar,328.718571189,0.0
+72 Solar,72,Solar,243.241909161,0.0
+73 Solar,73,Solar,203.443402523,0.0
+75 Solar,75,Solar,232.127956348,0.0
+76 Solar,76,Solar,80.4037717732,0.0
+77 Solar,77,Solar,144.715972126,0.0
+79 Solar,79,Solar,153.606375759,0.0
+80 Solar,80,Solar,34.2620170352,0.0
+81 Solar,81,Solar,217.054487558,0.0
+82 Solar,82,Solar,16.3482224843,0.0
+83 Solar,83,Solar,35.1643325868,0.0
+84 Solar,84,Solar,21.8924923001,0.0
+85 Solar,85,Solar,156.277964167,0.0
+88 Solar,88,Solar,8.1510919734,0.0
+89 Solar,89,Solar,1.79196759744,0.0
+90 Solar,90,Solar,81.2499299671,0.0
+91 Solar,91,Solar,3.68518233687,0.0
+92 Solar,92,Solar,61.3154903889,0.0
+93 Solar,93,Solar,191.635296053,0.0
+97 Solar,97,Solar,59.4243426049,0.0
+98 Solar,98,Solar,48.5382676619,0.0
+101 Solar,101,Solar,119.077524519,0.0
+102 Solar,102,Solar,142.844699621,0.0
+103 Solar,103,Solar,9.84236066,0.0
+108 Solar,108,Solar,7.18318255245,0.0
+109 Solar,109,Solar,9.5608896996,0.0
+110 Solar,110,Solar,54.7900098014,0.0
+111 Solar,111,Solar,138.730049031,0.0
+112 Solar,112,Solar,2.85898664312,0.0
+113 Solar,113,Solar,4.79549373064,0.0
+114 Solar,114,Solar,86.7035713777,0.0
+115 Solar,115,Solar,25.3565007917,0.0
+116 Solar,116,Solar,7.64365313712,0.0
+118 Solar,118,Solar,45.6581688249,0.0
+119 Solar,119,Solar,26.209248478,0.0
+121 Solar,121,Solar,16.3630315106,0.0
+122 Solar,122,Solar,43.4771775464,0.0
+126 Solar,126,Solar,42.0249070995,0.0
+127 Solar,127,Solar,19.3952363453,0.0
+130 Solar,130,Solar,19.4912494116,0.0
+131 Solar,131,Solar,6.05227179856,0.0
+132 Solar,132,Solar,18.5716563093,0.0
+133 Solar,133,Solar,6.42055374372,0.0
+134 Solar,134,Solar,10.8112029419,0.0
+135 Solar,135,Solar,27.9762174524,0.0
+136 Solar,136,Solar,28.1838273805,0.0
+137 Solar,137,Solar,193.234776211,0.0
+139 Solar,139,Solar,6.86558614609,0.0
+140 Solar,140,Solar,10.6310697811,0.0
+141 Solar,141,Solar,4.92036804098,0.0
+142 Solar,142,Solar,6.68963671768,0.0
+144 Solar,144,Solar,1.91202440048,0.0
+145 Solar,145,Solar,8.05638783349,0.0
+146 Solar,146,Solar,5.69359712972,0.0
+147 Solar,147,Solar,20.7171111431,0.0
+148 Solar,148,Solar,8.93845403313,0.0
+149 Solar,149,Solar,65.1824653363,0.0
+150 Solar,150,Solar,11.8788620772,0.0
+151 Solar,151,Solar,10.1964958266,0.0
+152 Solar,152,Solar,66.6139926948,0.0
+153 Solar,153,Solar,121.671046677,0.0
+154 Solar,154,Solar,12.4525836658,0.0
+155 Solar,155,Solar,32.4862488557,0.0
+158 Solar,158,Solar,25.8748930976,0.0
+161 Solar,161,Solar,67.4333290023,0.0
+162 Solar,162,Solar,9.64304372622,0.0
+163 Solar,163,Solar,19.1661348612,0.0
+164 Solar,164,Solar,25.1814057028,0.0
+166 Solar,166,Solar,29.114828087,0.0
+167 Solar,167,Solar,12.1621880467,0.0
+168 Solar,168,Solar,29.1835928188,0.0
+169 Solar,169,Solar,2.23765189247,0.0
+170 Solar,170,Solar,5.02370478794,0.0
+171 Solar,171,Solar,11.7306227274,0.0
+172 Solar,172,Solar,3.41768401337,0.0
+173 Solar,173,Solar,11.7659600244,0.0
+174 Solar,174,Solar,11.1448823949,0.0
+175 Solar,175,Solar,3.73270979541,0.0
+176 Solar,176,Solar,17.4348273992,0.0
+177 Solar,177,Solar,109.345623408,0.0
+178 Solar,178,Solar,23.4815557252,0.0
+179 Solar,179,Solar,176.928964154,0.0
+180 Solar,180,Solar,161.276649117,0.0
+181 Solar,181,Solar,84.0705616914,0.0
+182 Solar,182,Solar,18.431240768,0.0
+183 Solar,183,Solar,47.5302099481,0.0
+185 Solar,185,Solar,10.7907104783,0.0
+186 Solar,186,Solar,2.68010525828,0.0
+187 Solar,187,Solar,5.63130043544,0.0
+188 Solar,188,Solar,1.87938058935,0.0
+189 Solar,189,Solar,91.7766704254,0.0
+190 Solar,190,Solar,186.94217135,0.0
+192 Solar,192,Solar,138.604086709,0.0
+193 Solar,193,Solar,3.04032494127,0.0
+194 Solar,194,Solar,1.60064915912,0.0
+196 Solar,196,Solar,1.57820666119,0.0
+197 Solar,197,Solar,48.6597169142,0.0
+198 Solar,198,Solar,2.87787743383,0.0
+199 Solar,199,Solar,5.22728175119,0.0
+200 Solar,200,Solar,3.92704342258,0.0
+202 Solar,202,Solar,72.6779347262,0.0
+203 Solar,203,Solar,111.043024571,0.0
+204 Solar,204,Solar,62.4049705273,0.0
+205 Solar,205,Solar,10.5799252948,0.0
+206 Solar,206,Solar,4.09103357811,0.0
+207 Solar,207,Solar,47.970380957,0.0
+208 Solar,208,Solar,31.23366266,0.0
+209 Solar,209,Solar,83.1733681904,0.0
+210 Solar,210,Solar,13.8872934732,0.0
+211 Solar,211,Solar,226.804107757,0.0
+212 Solar,212,Solar,71.3804125043,0.0
+213 Solar,213,Solar,52.1481022426,0.0
+214 Solar,214,Solar,17.3006198894,0.0
+215 Solar,215,Solar,39.8924684097,0.0
+216 Solar,216,Solar,9.18976482456,0.0
+217 Solar,217,Solar,40.5756460295,0.0
+218 Solar,218,Solar,74.9224344102,0.0
+219 Solar,219,Solar,81.0354832754,0.0
+221 Solar,221,Solar,112.018080105,0.0
+222 Solar,222,Solar,18.1587294633,0.0
+223 Solar,223,Solar,116.696893662,0.0
+224 Solar,224,Solar,116.477465463,0.0
+225 Solar,225,Solar,228.386530018,0.0
+226 Solar,226,Solar,26.5015733691,0.0
+227 Solar,227,Solar,86.2365746488,0.0
+228 Solar,228,Solar,53.6568323407,0.0
+229 Solar,229,Solar,23.1327737351,0.0
+230 Solar,230,Solar,53.342089814,0.0
+234 Solar,234,Solar,136.821485252,0.0
+235 Solar,235,Solar,25.6063102247,0.0
+237 Solar,237,Solar,5.35610593423,0.0
+238 Solar,238,Solar,55.8258151624,0.0
+239 Solar,239,Solar,37.2971956496,0.0
+240 Solar,240,Solar,25.1498061516,0.0
+241 Solar,241,Solar,48.5877681047,0.0
+242 Solar,242,Solar,127.647586328,0.0
+245 Solar,245,Solar,52.0517875922,0.0
+246 Solar,246,Solar,6.76177981575,0.0
+249 Solar,249,Solar,11.7078004149,0.0
+253 Solar,253,Solar,26.2886918355,0.0
+254 Solar,254,Solar,226.257418351,0.0
+255 Solar,255,Solar,183.631946845,0.0
+256 Solar,256,Solar,7.21385449034,0.0
+257 Solar,257,Solar,75.6388526054,0.0
+258 Solar,258,Solar,90.7750732185,0.0
+259 Solar,259,Solar,42.3125380802,0.0
+260 Solar,260,Solar,155.279397297,0.0
+262 Solar,262,Solar,156.979011577,0.0
+265 Solar,265,Solar,82.9282512593,0.0
+266 Solar,266,Solar,301.614349192,0.0
+268 Solar,268,Solar,19.4889665285,0.0
+269 Solar,269,Solar,54.0671688866,0.0
+270 Solar,270,Solar,82.1519469094,0.0
+271 Solar,271,Solar,21.3295659833,0.0
+273 Solar,273,Solar,2.85527347592,0.0
+274 Solar,274,Solar,36.2687832585,0.0
+275 Solar,275,Solar,55.7508443105,0.0
+276 Solar,276,Solar,84.3085014161,0.0
+277 Solar,277,Solar,0.456443333038,0.0
+278 Solar,278,Solar,65.2833137834,0.0
+280 Solar,280,Solar,220.758669251,0.0
+283 Solar,283,Solar,51.3671639748,0.0
+284 Solar,284,Solar,151.902129991,0.0
+285 Solar,285,Solar,383.858473404,0.0
+286 Solar,286,Solar,60.6556523832,0.0
+287 Solar,287,Solar,77.3752768096,0.0
+288 Solar,288,Solar,153.887449491,0.0
+289 Solar,289,Solar,89.4394256267,0.0
+290 Solar,290,Solar,194.473407228,0.0
+291 Solar,291,Solar,116.049525596,0.0
+293 Solar,293,Solar,33.5259472314,0.0
+294 Solar,294,Solar,66.6389544354,0.0
+295 Solar,295,Solar,35.869318087,0.0
+296 Solar,296,Solar,25.6191621951,0.0
+297 Solar,297,Solar,0.986841253211,0.0
+298 Solar,298,Solar,3.77532544167,0.0
+299 Solar,299,Solar,31.2155911865,0.0
+300 Solar,300,Solar,172.123236393,0.0
+301 Solar,301,Solar,25.9637060018,0.0
+302 Solar,302,Solar,67.2193133171,0.0
+304 Solar,304,Solar,218.703564343,0.0
+305 Solar,305,Solar,22.1918482816,0.0
+306 Solar,306,Solar,18.4162831018,0.0
+309 Solar,309,Solar,136.190504425,0.0
+310 Solar,310,Solar,79.2700055257,0.0
+311 Solar,311,Solar,408.37422005,0.0
+313 Solar,313,Solar,46.2770010595,0.0
+314 Solar,314,Solar,93.8077865618,0.0
+316 Solar,316,Solar,197.087429677,0.0
+318 Solar,318,Solar,311.473266956,0.0
+319 Solar,319,Solar,156.546089273,0.0
+320 Solar,320,Solar,114.687410687,0.0
+321 Solar,321,Solar,48.4439464501,0.0
+323 Solar,323,Solar,107.077621671,0.0
+324 Solar,324,Solar,90.1366736759,0.0
+325 Solar,325,Solar,21.9947694651,0.0
+326 Solar,326,Solar,112.249862957,0.0
+327 Solar,327,Solar,99.8112078997,0.0
+328 Solar,328,Solar,95.5908999584,0.0
+329 Solar,329,Solar,159.818571632,0.0
+330 Solar,330,Solar,235.581664439,0.0
+331 Solar,331,Solar,479.248155829,0.0
+333 Solar,333,Solar,276.640075051,0.0
+335 Solar,335,Solar,272.215344887,0.0
+337 Solar,337,Solar,533.823158688,0.0
+339 Solar,339,Solar,88.5771395366,0.0
+340 Solar,340,Solar,197.787397172,0.0
+341 Solar,341,Solar,111.203655583,0.0
+342 Solar,342,Solar,199.45798322,0.0
+343 Solar,343,Solar,80.0706265568,0.0
+344 Solar,344,Solar,78.4850441808,0.0
+345 Solar,345,Solar,97.8729744075,0.0
+346 Solar,346,Solar,7.06706321303,0.0
+347 Solar,347,Solar,9.94901011501,0.0
+348 Solar,348,Solar,10.7390924222,0.0
+349 Solar,349,Solar,240.920274276,0.0
+350 Solar,350,Solar,275.412619907,0.0
+352 Solar,352,Solar,195.868212622,0.0
+354 Solar,354,Solar,123.060645601,0.0
+355 Solar,355,Solar,9.48628233579,0.0
+356 Solar,356,Solar,24.0580395312,0.0
+357 Solar,357,Solar,1.41216689344,0.0
+358 Solar,358,Solar,1.17103382504,0.0
+359 Solar,359,Solar,8.91430562005,0.0
+361 Solar,361,Solar,41.7228166946,0.0
+363 Solar,363,Solar,6.61764092982,0.0
+364 Solar,364,Solar,3.33585971783,0.0
+365 Solar,365,Solar,10.4345225167,0.0
+366 Solar,366,Solar,63.4117651656,0.0
+367 Solar,367,Solar,14.8357577621,0.0
+368 Solar,368,Solar,51.1022503929,0.0
+369 Solar,369,Solar,79.2867662718,0.0
+370 Solar,370,Solar,21.0067488094,0.0
+371 Solar,371,Solar,11.3051921841,0.0
+372 Solar,372,Solar,15.1825713303,0.0
+373 Solar,373,Solar,399.133201245,0.0
+374 Solar,374,Solar,23.2049103442,0.0
+375 Solar,375,Solar,21.4693567656,0.0
+376 Solar,376,Solar,28.1564825237,0.0
+377 Solar,377,Solar,118.262711802,0.0
+378 Solar,378,Solar,33.0312281458,0.0
+379 Solar,379,Solar,74.1394082622,0.0
+380 Solar,380,Solar,53.4082985092,0.0
+381 Solar,381,Solar,47.3452596402,0.0
+383 Solar,383,Solar,180.894957129,0.0
+386 Solar,386,Solar,62.5726417247,0.0
+387 Solar,387,Solar,61.9531425507,0.0
+388 Solar,388,Solar,30.4451691568,0.0
+389 Solar,389,Solar,280.614896696,0.0
+390 Solar,390,Solar,173.515675268,0.0
+392 Solar,392,Solar,1.5383477261,0.0
+393 Solar,393,Solar,79.7135796057,0.0
+394 Solar,394,Solar,196.679379837,0.0
+395 Solar,395,Solar,170.831583767,0.0
+396 Solar,396,Solar,131.456153348,0.0
+397 Solar,397,Solar,56.5650540612,0.0
+398 Solar,398,Solar,81.5919504805,0.0
+399 Solar,399,Solar,74.1012522785,0.0
+400 Solar,400,Solar,30.3035516899,0.0
+401 Solar,401,Solar,43.2989213414,0.0
+402 Solar,402,Solar,69.2632549986,0.0
+405 Solar,405,Solar,27.7247677283,0.0
+406 Solar,406,Solar,69.8900097171,0.0
+409 Solar,409,Solar,26.5606245666,0.0
+410 Solar,410,Solar,81.3619621142,0.0
+411 Solar,411,Solar,102.529569026,0.0
+412 Solar,412,Solar,109.809789706,0.0
+414 Solar,414,Solar,6.41796892856,0.0
+415 Solar,415,Solar,12.6293305345,0.0
+416 Solar,416,Solar,25.5809127568,0.0
+417 Solar,417,Solar,183.749132895,0.0
+418 Solar,418,Solar,132.975197331,0.0
+422 Solar,422,Solar,22.9826318392,0.0
+423 Solar,423,Solar,7.46863292826,0.0
+424 Solar,424,Solar,19.2646857571,0.0
+425 Solar,425,Solar,32.3842943932,0.0
+426 Solar,426,Solar,31.4360021066,0.0
+427 Solar,427,Solar,3.74984023399,0.0
+428 Solar,428,Solar,120.215573965,0.0
+429 Solar,429,Solar,9.51469636955,0.0
+430 Solar,430,Solar,37.6190969078,0.0
+431 Solar,431,Solar,48.5405800132,0.0
+432 Solar,432,Solar,7.95644447902,0.0
+433 Solar,433,Solar,37.6069157472,0.0
+434 Solar,434,Solar,30.1167105203,0.0
+435 Solar,435,Solar,2.24116723731,0.0
+436 Solar,436,Solar,121.687485113,0.0
+437 Solar,437,Solar,63.6543584058,0.0
+438 Solar,438,Solar,41.2295969441,0.0
+439 Solar,439,Solar,27.3744152868,0.0
+440 Solar,440,Solar,25.3943741814,0.0
+441 Solar,441,Solar,84.1636035878,0.0
+442 Solar,442,Solar,26.86114381,0.0
+443 Solar,443,Solar,32.5128258133,0.0
+444 Solar,444,Solar,30.0637291945,0.0
+445 Solar,445,Solar,138.236316083,0.0
+446 Solar,446,Solar,68.0977716531,0.0
+447 Solar,447,Solar,98.2891409367,0.0
+448 Solar,448,Solar,2.04128815414,0.0
+449 Solar,449,Solar,6.45337371893,0.0
+451 Solar,451,Solar,2.75944832878,0.0
+452 Solar,452,Solar,54.5646653518,0.0
+453 Solar,453,Solar,52.6484439662,0.0
+454 Solar,454,Solar,1.68385355098,0.0
+455 Solar,455,Solar,9.02528346733,0.0
+456 Solar,456,Solar,3.55441515269,0.0
+457 Solar,457,Solar,7.83757575517,0.0
+459 Solar,459,Solar,4.93667191188,0.0
+460 Solar,460,Solar,1.13571664617,0.0
+461 Solar,461,Solar,8.37432949145,0.0
+462 Solar,462,Solar,1.75288097417,0.0
+463 Solar,463,Solar,38.4674700625,0.0
+464 Solar,464,Solar,4.53579937256,0.0
+465 Solar,465,Solar,5.12064063763,0.0
+466 Solar,466,Solar,6.94095668978,0.0
+467 Solar,467,Solar,5.86546800139,0.0
+468 Solar,468,Solar,47.5101752353,0.0
+469 Solar,469,Solar,5.25539819324,0.0
+470 Solar,470,Solar,16.9376711255,0.0
+471 Solar,471,Solar,4.14121117669,0.0
+472 Solar,472,Solar,91.3351836439,0.0
+473 Solar,473,Solar,24.8426974,0.0
+474 Solar,474,Solar,30.8363184682,0.0
+475 Solar,475,Solar,38.1469896962,0.0
+476 Solar,476,Solar,46.5682001194,0.0
+477 Solar,477,Solar,31.3475721608,0.0
+478 Solar,478,Solar,0.14062786392,0.0
+479 Solar,479,Solar,45.2572344968,0.0
+480 Solar,480,Solar,14.824594689,0.0
+481 Solar,481,Solar,18.2704986262,0.0
+482 Solar,482,Solar,12.0004959782,0.0
+483 Solar,483,Solar,78.1145093775,0.0
+484 Solar,484,Solar,133.539659181,0.0
+485 Solar,485,Solar,281.819662447,0.0
+486 Solar,486,Solar,135.492385271,0.0
+487 Solar,487,Solar,79.1844275783,0.0
+488 Solar,488,Solar,9.16060720929,0.0
+489 Solar,489,Solar,72.3565226403,0.0
+490 Solar,490,Solar,28.8936368193,0.0
+491 Solar,491,Solar,50.4778661943,0.0
+492 Solar,492,Solar,32.8746763897,0.0
+493 Solar,493,Solar,20.2594855058,0.0
+494 Solar,494,Solar,8.18979902657,0.0
+495 Solar,495,Solar,101.236915064,0.0
+2_220kV Solar,2_220kV,Solar,6.78252247482,0.0
+5_220kV Solar,5_220kV,Solar,15.9445613219,0.0
+10_220kV Solar,10_220kV,Solar,159.570248092,0.0
+12_220kV Solar,12_220kV,Solar,277.793547711,0.0
+13_220kV Solar,13_220kV,Solar,186.387377279,0.0
+15_220kV Solar,15_220kV,Solar,120.486097306,0.0
+18_220kV Solar,18_220kV,Solar,61.1612999846,0.0
+20_220kV Solar,20_220kV,Solar,9.95471989703,0.0
+22_220kV Solar,22_220kV,Solar,230.400934825,0.0
+24_220kV Solar,24_220kV,Solar,66.1161367928,0.0
+26_220kV Solar,26_220kV,Solar,21.8361627105,0.0
+30_220kV Solar,30_220kV,Solar,36.5183261461,0.0
+32_220kV Solar,32_220kV,Solar,135.324360757,0.0
+37_220kV Solar,37_220kV,Solar,96.6101777695,0.0
+42_220kV Solar,42_220kV,Solar,65.6688094022,0.0
+46_220kV Solar,46_220kV,Solar,1.50988418606,0.0
+52_220kV Solar,52_220kV,Solar,4.80483205253,0.0
+56_220kV Solar,56_220kV,Solar,11.0049726358,0.0
+61_220kV Solar,61_220kV,Solar,38.0755601028,0.0
+68_220kV Solar,68_220kV,Solar,46.7223785366,0.0
+69_220kV Solar,69_220kV,Solar,44.2391882093,0.0
+74_220kV Solar,74_220kV,Solar,383.418198179,0.0
+78_220kV Solar,78_220kV,Solar,62.3356431164,0.0
+86_220kV Solar,86_220kV,Solar,6.00797041814,0.0
+87_220kV Solar,87_220kV,Solar,134.60573289,0.0
+94_220kV Solar,94_220kV,Solar,89.4256193232,0.0
+95_220kV Solar,95_220kV,Solar,103.003683059,0.0
+96_220kV Solar,96_220kV,Solar,18.9808285849,0.0
+99_220kV Solar,99_220kV,Solar,104.495096936,0.0
+100_220kV Solar,100_220kV,Solar,70.7548700462,0.0
+104_220kV Solar,104_220kV,Solar,3.65255829765,0.0
+105_220kV Solar,105_220kV,Solar,93.133764568,0.0
+106_220kV Solar,106_220kV,Solar,10.6514426275,0.0
+107_220kV Solar,107_220kV,Solar,1.30943921024,0.0
+117_220kV Solar,117_220kV,Solar,17.9962458899,0.0
+120_220kV Solar,120_220kV,Solar,83.0754127741,0.0
+123_220kV Solar,123_220kV,Solar,10.1932288932,0.0
+124_220kV Solar,124_220kV,Solar,0.866492729284,0.0
+125_220kV Solar,125_220kV,Solar,7.9175966632,0.0
+128_220kV Solar,128_220kV,Solar,67.7239512483,0.0
+129_220kV Solar,129_220kV,Solar,8.92855603065,0.0
+138_220kV Solar,138_220kV,Solar,12.7268921642,0.0
+143_220kV Solar,143_220kV,Solar,6.62525480382,0.0
+156_220kV Solar,156_220kV,Solar,38.7248883709,0.0
+157_220kV Solar,157_220kV,Solar,131.682322011,0.0
+159_220kV Solar,159_220kV,Solar,59.7917587743,0.0
+160_220kV Solar,160_220kV,Solar,35.9869279893,0.0
+165_220kV Solar,165_220kV,Solar,13.5798950324,0.0
+184_220kV Solar,184_220kV,Solar,17.8414810649,0.0
+191_220kV Solar,191_220kV,Solar,3.15017898174,0.0
+195_220kV Solar,195_220kV,Solar,0.731379679998,0.0
+201_220kV Solar,201_220kV,Solar,66.5941206082,0.0
+220_220kV Solar,220_220kV,Solar,18.7854907646,0.0
+231_220kV Solar,231_220kV,Solar,2.67419933099,0.0
+232_220kV Solar,232_220kV,Solar,99.0742349063,0.0
+233_220kV Solar,233_220kV,Solar,201.733891319,0.0
+236_220kV Solar,236_220kV,Solar,15.0481177122,0.0
+247_220kV Solar,247_220kV,Solar,236.871780957,0.0
+248_220kV Solar,248_220kV,Solar,14.4044085501,0.0
+250_220kV Solar,250_220kV,Solar,0.0283784055798,0.0
+251_220kV Solar,251_220kV,Solar,0.534696196047,0.0
+252_220kV Solar,252_220kV,Solar,2.75090688335,0.0
+261_220kV Solar,261_220kV,Solar,81.9291796662,0.0
+263_220kV Solar,263_220kV,Solar,2.17499037282,0.0
+264_220kV Solar,264_220kV,Solar,226.383636562,0.0
+267_220kV Solar,267_220kV,Solar,1.33159165748,0.0
+272_220kV Solar,272_220kV,Solar,189.722791697,0.0
+279_220kV Solar,279_220kV,Solar,100.619409992,0.0
+281_220kV Solar,281_220kV,Solar,144.682716774,0.0
+282_220kV Solar,282_220kV,Solar,134.937779598,0.0
+292_220kV Solar,292_220kV,Solar,155.990147453,0.0
+303_220kV Solar,303_220kV,Solar,94.4706110276,0.0
+307_220kV Solar,307_220kV,Solar,41.9758348816,0.0
+308_220kV Solar,308_220kV,Solar,298.346979291,0.0
+312_220kV Solar,312_220kV,Solar,393.914066526,0.0
+315_220kV Solar,315_220kV,Solar,251.944938615,0.0
+317_220kV Solar,317_220kV,Solar,10.3782881081,0.0
+322_220kV Solar,322_220kV,Solar,50.3514256534,0.0
+332_220kV Solar,332_220kV,Solar,849.576943945,0.0
+334_220kV Solar,334_220kV,Solar,233.477991242,0.0
+336_220kV Solar,336_220kV,Solar,242.698642978,0.0
+338_220kV Solar,338_220kV,Solar,255.834575646,0.0
+351_220kV Solar,351_220kV,Solar,262.446697862,0.0
+353_220kV Solar,353_220kV,Solar,91.306831625,0.0
+360_220kV Solar,360_220kV,Solar,26.5925612809,0.0
+362_220kV Solar,362_220kV,Solar,12.1265109683,0.0
+382_220kV Solar,382_220kV,Solar,199.184531465,0.0
+384_220kV Solar,384_220kV,Solar,579.835050797,0.0
+385_220kV Solar,385_220kV,Solar,122.315702959,0.0
+391_220kV Solar,391_220kV,Solar,30.6064358953,0.0
+403_220kV Solar,403_220kV,Solar,23.6450711466,0.0
+404_220kV Solar,404_220kV,Solar,17.7333803642,0.0
+413_220kV Solar,413_220kV,Solar,72.0714562574,0.0
+421_220kV Solar,421_220kV,Solar,59.6608875033,0.0
+450_220kV Solar,450_220kV,Solar,1.68150652412,0.0
+458_220kV Solar,458_220kV,Solar,0.116706305643,0.0

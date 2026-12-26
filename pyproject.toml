@@ -1,0 +1,25 @@
+[project]
+name = "data-science-for-esm-gamspy"
+version = "0.1.0"
+description = "GAMSPy translations of the optimisation workshops in Data Science for Energy System Modelling"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+license = { file = "LICENSE" }
+dependencies = ["gamspy>=1.31", "pandas", "numpy", "h5py"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-xdist", "ruff"]
+oracle = ["pypsa==1.4.0", "linopy==0.10.1", "pyomo", "highspy", "matplotlib"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

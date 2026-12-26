@@ -1,0 +1,7 @@
+name,bus,carrier,efficiency,marginal_cost,capital_cost,p_nom_min,co2_emissions
+Manchester Wind,Manchester,wind,1.0,0.11,2793.6516029328,100.0,0.0
+Manchester Gas,Manchester,gas,0.3500264336,4.5323676307,196.6151679691,0.0,0.24
+Norway Wind,Norway,wind,1.0,0.09,2184.3747960912,100.0,0.0
+Norway Gas,Norway,gas,0.3568363832,5.8928445406,158.2512497168,0.0,0.24
+Frankfurt Wind,Frankfurt,wind,1.0,0.1,2129.4561224763,100.0,0.0
+Frankfurt Gas,Frankfurt,gas,0.3516658529,4.0863219899,102.6769530076,0.0,0.24

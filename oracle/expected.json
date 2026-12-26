@@ -1,0 +1,960 @@
+{
+ "models/ac_dc_meshed.py": {
+  "source": "dsesm/11-workshop-groupwork.ipynb",
+  "kind": "derived",
+  "note": "The notebook loads this network to test a solver; the reference run solves it with HiGHS.",
+  "expected": {
+   "objective": 18441021.47772,
+   "generators_mw": {
+    "Manchester Wind": 4090.8097783497533,
+    "Manchester Gas": 0.0,
+    "Norway Wind": 1533.5998578542476,
+    "Norway Gas": 0.0,
+    "Frankfurt Wind": 1667.7244197394343,
+    "Frankfurt Gas": 982.0344827209533
+   },
+   "lines_mw": {
+    "0": 725.074679454888,
+    "1": 1497.2754709623562,
+    "2": 890.4066412693504,
+    "3": 362.6267736379523,
+    "4": 633.442700718806,
+    "5": 474.154279994158,
+    "6": 1030.848768243746
+   },
+   "links_mw": {
+    "Norwich Converter": 1353.3311006814326,
+    "Norway Converter": 1079.909828220583,
+    "Bremen Converter": 1570.6601723726135,
+    "DC link": 0.0
+   }
+  }
+ },
+ "models/expansion_course_network.py": {
+  "source": "dsesm/13-workshop-interactive-visualisation.ipynb",
+  "kind": "executed",
+  "note": "The network has a storage efficiency of 0.96 per direction, the current notebook the square root of it.",
+  "expected": {
+   "objective_bn": 69.99150899240472,
+   "capacity_gw": {
+    "OCGT": 0.0,
+    "onwind": 192.88699882061164,
+    "offwind": 71.6063198346494,
+    "solar": 256.671669127525,
+    "battery": 58.504537683062146,
+    "hydrogen": 43.4302216228525
+   },
+   "generation_twh": {
+    "OCGT": 0.0,
+    "onwind": 83.97023373308143,
+    "offwind": 214.18425048307395,
+    "solar": 270.30581903095265
+   },
+   "emissions_mt": 0.0
+  }
+ },
+ "models/expansion_exercise_1_costs_2050.py": {
+  "source": "dsesm/10-workshop-pypsa-cem.ipynb",
+  "kind": "derived",
+  "note": "The change was applied to the PyPSA network of the notebook.",
+  "expected": {
+   "objective_bn": 67.76252941907579,
+   "capacity_gw": {
+    "OCGT": 0.0,
+    "onwind": 150.85076071332207,
+    "offwind": 62.575089197499025,
+    "solar": 268.325827250505,
+    "battery": 86.29724654520095,
+    "hydrogen": 50.83502809707205
+   },
+   "generation_twh": {
+    "OCGT": 0.0,
+    "onwind": 77.82832755045054,
+    "offwind": 192.22312176628233,
+    "solar": 288.4620609332084
+   },
+   "emissions_mt": 0.0
+  }
+ },
+ "models/expansion_exercise_2_one_storage.py": {
+  "source": "dsesm/10-workshop-pypsa-cem.ipynb",
+  "kind": "derived",
+  "note": "The change was applied to the PyPSA network of the notebook.",
+  "expected": {
+   "without_hydrogen": {
+    "objective_bn": 161.01135027259343,
+    "capacity_gw": {
+     "OCGT": 0.0,
+     "onwind": 342.9859546223403,
+     "offwind": 22.478516735616502,
+     "solar": 748.7875743745651,
+     "battery": 660.6470329943695
+    },
+    "generation_twh": {
+     "OCGT": 0.0,
+     "onwind": 38.698211423844334,
+     "offwind": 31.342372336677023,
+     "solar": 416.86849435641915
+    },
+    "emissions_mt": 0.0
+   },
+   "without_battery": {
+    "objective_bn": 95.01633205841907,
+    "capacity_gw": {
+     "OCGT": 0.0,
+     "onwind": 104.68164174886519,
+     "offwind": 121.75963681634876,
+     "solar": 239.05263500398976,
+     "hydrogen": 67.51040190540222
+    },
+    "generation_twh": {
+     "OCGT": 0.0,
+     "onwind": 34.59168421857368,
+     "offwind": 352.3306703804852,
+     "solar": 250.05099727448072
+    },
+    "emissions_mt": 0.0
+   }
+  }
+ },
+ "models/expansion_exercise_3_one_renewable.py": {
+  "source": "dsesm/10-workshop-pypsa-cem.ipynb",
+  "kind": "derived",
+  "note": "The change was applied to the PyPSA network of the notebook.",
+  "expected": {
+   "only_solar": {
+    "objective_bn": 163.47014431854794,
+    "capacity_gw": {
+     "OCGT": 0.0,
+     "solar": 1666.8053477859723,
+     "battery": 335.8518851038765,
+     "hydrogen": 40.30565821735161
+    },
+    "generation_twh": {
+     "OCGT": 0.0,
+     "solar": 518.2482979843334
+    },
+    "emissions_mt": 0.0
+   },
+   "only_wind": {
+    "objective_bn": 113.12114651247522,
+    "capacity_gw": {
+     "OCGT": 0.0,
+     "onwind": 410.0054804602742,
+     "offwind": 119.78327387334438,
+     "battery": 93.74877262107383,
+     "hydrogen": 42.54658938385096
+    },
+    "generation_twh": {
+     "OCGT": 0.0,
+     "onwind": 211.4560665447903,
+     "offwind": 377.3320793679949
+    },
+    "emissions_mt": 0.0
+   }
+  }
+ },
+ "models/expansion_exercise_4_hydrogen_duration.py": {
+  "source": "dsesm/10-workshop-pypsa-cem.ipynb",
+  "kind": "derived",
+  "note": "The change was applied to the PyPSA network of the notebook.",
+  "expected": {
+   "objective_bn": {
+    "84": 124.47128779860753,
+    "168": 100.35479851250325,
+    "336": 87.91858396743834,
+    "504": 80.42776138737824,
+    "672": 78.55342434009073,
+    "1008": 80.73154267154248
+   }
+  }
+ },
+ "models/expansion_exercise_5_other_region.py": {
+  "source": "dsesm/10-workshop-pypsa-cem.ipynb",
+  "kind": "derived",
+  "note": "The change was applied to the PyPSA network of the notebook.",
+  "expected": {
+   "objective_bn": 60.778858979292295,
+   "capacity_gw": {
+    "OCGT": 0.0,
+    "onwind": 138.84189530542173,
+    "solar": 183.5617457201851,
+    "battery": 67.54478203361144,
+    "hydrogen": 41.05281326026997
+   },
+   "generation_twh": {
+    "OCGT": 0.0,
+    "onwind": 372.9888078946589,
+    "solar": 202.26283552937076
+   },
+   "emissions_mt": 0.0
+  }
+ },
+ "models/expansion_exercise_6_nuclear.py": {
+  "source": "dsesm/10-workshop-pypsa-cem.ipynb",
+  "kind": "derived",
+  "note": "The generator was added to the PyPSA network of the notebook.",
+  "expected": {
+   "assumed_capital_cost": 947758.9752212986,
+   "assumed_cost": {
+    "objective_bn": 67.2712202108114,
+    "capacity_gw": {
+     "OCGT": 0.0,
+     "onwind": 17.682270904680003,
+     "offwind": 2.700840422436445,
+     "solar": 0.0,
+     "nuclear": 55.37305146070209,
+     "battery": 26.651351555334227,
+     "hydrogen": 5.946175803117631
+    },
+    "generation_twh": {
+     "OCGT": 0.0,
+     "onwind": 31.8688417264051,
+     "offwind": 8.58340698486031,
+     "solar": 0.0,
+     "nuclear": 447.678045999743
+    },
+    "emissions_mt": 0.0
+   },
+   "break_even_capital_cost": 1518467.9923240878,
+   "nuclear_gw_below_break_even": 18.256698114323505,
+   "nuclear_gw_above_break_even": 0.0
+  }
+ },
+ "models/expansion_gas_and_renewables.py": {
+  "source": "dsesm/10-workshop-pypsa-cem.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective_bn": 38.31215955570489,
+   "capacity_gw": {
+    "OCGT": 70.16435493729583,
+    "onwind": 0.0,
+    "offwind": 43.842343766466435,
+    "solar": 82.89713388229433
+   },
+   "generation_twh": {
+    "OCGT": 253.68146749258537,
+    "onwind": 0.0,
+    "offwind": 135.57865642552642,
+    "solar": 89.66561608188807
+   },
+   "emissions_mt": 122.50958674032172
+  }
+ },
+ "models/expansion_storage_and_emission_limits.py": {
+  "source": "dsesm/10-workshop-pypsa-cem.ipynb",
+  "kind": "executed",
+  "expected": {
+   "no_limit": {
+    "objective_bn": 38.31215955570489,
+    "capacity_gw": {
+     "OCGT": 70.16435493729583,
+     "onwind": 0.0,
+     "offwind": 43.842343766466435,
+     "solar": 82.89713388229433,
+     "battery": 0.0,
+     "hydrogen": 0.0
+    },
+    "generation_twh": {
+     "OCGT": 253.68146749258537,
+     "onwind": 0.0,
+     "offwind": 135.57865642552642,
+     "solar": 89.66561608188807
+    },
+    "emissions_mt": 122.50958674032172
+   },
+   "0_mt": {
+    "objective_bn": 87.91858396743831,
+    "capacity_gw": {
+     "OCGT": 0.0,
+     "onwind": 193.2600481843198,
+     "offwind": 71.40747905814956,
+     "solar": 254.8420592936468,
+     "battery": 57.37571229013618,
+     "hydrogen": 43.41505649954658
+    },
+    "generation_twh": {
+     "OCGT": 0.0,
+     "onwind": 84.43671471441847,
+     "offwind": 213.50807848265856,
+     "solar": 268.24639647422083
+    },
+    "emissions_mt": 0.0
+   },
+   "cost_eur_per_mwh": 183.57456412227563,
+   "150_mt": {
+    "objective_bn": 38.31215955570489,
+    "capacity_gw": {
+     "OCGT": 70.16435493729583,
+     "onwind": 0.0,
+     "offwind": 43.842343766466435,
+     "solar": 82.89713388229433,
+     "battery": 0.0,
+     "hydrogen": 0.0
+    },
+    "generation_twh": {
+     "OCGT": 253.68146749258537,
+     "onwind": 0.0,
+     "offwind": 135.57865642552642,
+     "solar": 89.66561608188807
+    },
+    "emissions_mt": 122.50958674032172
+   },
+   "100_mt": {
+    "objective_bn": 38.608128645505396,
+    "capacity_gw": {
+     "OCGT": 62.20049243965804,
+     "onwind": 0.0,
+     "offwind": 55.33693539243781,
+     "solar": 98.28394173394864,
+     "battery": 7.982611056567353,
+     "hydrogen": 0.0
+    },
+    "generation_twh": {
+     "OCGT": 207.07070707070713,
+     "onwind": 0.0,
+     "offwind": 166.0330887325347,
+     "solar": 106.01582844708015
+    },
+    "emissions_mt": 100.00000000000004
+   },
+   "50_mt": {
+    "objective_bn": 44.68630538732804,
+    "capacity_gw": {
+     "OCGT": 52.16241062111731,
+     "onwind": 0.33807195722796557,
+     "offwind": 77.76493004765302,
+     "solar": 182.89617161066434,
+     "battery": 50.02132043331545,
+     "hydrogen": 0.0
+    },
+    "generation_twh": {
+     "OCGT": 103.53535353535338,
+     "onwind": 0.24035792820327273,
+     "offwind": 190.61956782213815,
+     "solar": 186.24482954226283
+    },
+    "emissions_mt": 49.99999999999993
+   },
+   "25_mt": {
+    "objective_bn": 52.64821861048357,
+    "capacity_gw": {
+     "OCGT": 46.64885144453591,
+     "onwind": 36.054793497391294,
+     "offwind": 68.36423798294405,
+     "solar": 249.20207989720387,
+     "battery": 105.65021116422318,
+     "hydrogen": 0.0
+    },
+    "generation_twh": {
+     "OCGT": 51.767676767676726,
+     "onwind": 18.545327456721836,
+     "offwind": 162.1310965206401,
+     "solar": 250.16425790913542
+    },
+    "emissions_mt": 24.999999999999982
+   }
+  }
+ },
+ "models/linopy_small_lp.py": {
+  "source": "dsesm/14-workshop-linopy.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 2.8620689655172415,
+   "x": 0.034482758620689745,
+   "y": 1.4137931034482758,
+   "shadow_prices": {
+    "con0": 0.27586206896551724,
+    "con1": 0.03448275862068966
+   }
+  }
+ },
+ "models/linopy_time_indexed_lp.py": {
+  "source": "dsesm/14-workshop-linopy.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 128.79310344827587,
+   "x": [
+    0.0,
+    0.034482758620689745,
+    0.06896551724137949,
+    0.10344827586206902,
+    0.13793103448275898,
+    0.1724137931034485,
+    0.20689655172413804,
+    0.24137931034482757,
+    0.27586206896551796,
+    0.31034482758620746
+   ],
+   "y": [
+    0.0,
+    1.4137931034482758,
+    2.8275862068965516,
+    4.241379310344827,
+    5.655172413793103,
+    7.068965517241379,
+    8.482758620689655,
+    9.896551724137932,
+    11.310344827586206,
+    12.724137931034482
+   ]
+  }
+ },
+ "models/market_exercise_cyclic_storage.py": {
+  "source": "dsesm/08-workshop-pyomo.ipynb",
+  "kind": "derived",
+  "note": "Rebuilt with linopy.",
+  "expected": {
+   "objective": 6072402.59997408,
+   "empty_start": 6072402.59997408
+  }
+ },
+ "models/market_exercise_emission_limit.py": {
+  "source": "dsesm/08-workshop-pyomo.ipynb",
+  "kind": "derived",
+  "note": "Rebuilt with linopy. The 50% limit of the exercise is infeasible.",
+  "expected": {
+   "unconstrained": {
+    "objective": 6072402.59997408,
+    "generation": {
+     "Coal": 140000.0,
+     "Wind": 5400.0,
+     "Gas": 30300.0,
+     "Oil": 680.0324996760006
+    },
+    "emissions": 155195.8671042525
+   },
+   "status_at_50_percent": "infeasible",
+   "least_emissions": 151534.9156590536,
+   "halfway": {
+    "objective": 6177407.965119411,
+    "generation": {
+     "Coal": 136748.05532242637,
+     "Wind": 5400.0,
+     "Gas": 32000.0,
+     "Oil": 1937.0788180827585
+    },
+    "emissions": 153365.39138165305
+   }
+  }
+ },
+ "models/market_exercise_storage_parameters.py": {
+  "source": "dsesm/08-workshop-pyomo.ipynb",
+  "kind": "derived",
+  "note": "Rebuilt with linopy.",
+  "expected": {
+   "objective": {
+    "base": 6072402.59997408,
+    "power": 6071442.923971488,
+    "energy": 6072402.59997408,
+    "efficiency": 6048195.053550169,
+    "standing_loss": 6072402.339979005
+   }
+  }
+ },
+ "models/market_several_periods.py": {
+  "source": "dsesm/08-workshop-pyomo.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 6082000.0,
+   "dispatch": {
+    "Coal": [
+     35000.0,
+     35000.0,
+     35000.0,
+     35000.0
+    ],
+    "Wind": [
+     900.0,
+     1800.0,
+     1200.0,
+     1500.0
+    ],
+    "Gas": [
+     6100.0,
+     6200.0,
+     8000.0,
+     8000.0
+    ],
+    "Oil": [
+     0.0,
+     0.0,
+     800.0,
+     1500.0
+    ]
+   },
+   "price": [
+    60.0,
+    60.0,
+    80.0,
+    80.0
+   ]
+  }
+ },
+ "models/market_single_zone.py": {
+  "source": "dsesm/08-workshop-pyomo.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 1290000.0,
+   "dispatch": {
+    "Coal": 35000.0,
+    "Wind": 3000.0,
+    "Gas": 4000.0,
+    "Oil": 0.0
+   },
+   "price": 60.0,
+   "scarcity_rent": {
+    "Coal": -30.0,
+    "Wind": -60.0,
+    "Gas": -0.0,
+    "Oil": -0.0
+   }
+  }
+ },
+ "models/market_storage.py": {
+  "source": "dsesm/08-workshop-pyomo.ipynb",
+  "kind": "executed",
+  "note": "The charging pattern is not unique, so only the generation is compared.",
+  "expected": {
+   "objective": 6072402.59997408,
+   "generation": {
+    "Coal": 140000.0,
+    "Wind": 5400.0,
+    "Gas": 30300.0,
+    "Oil": 680.0324996760006
+   }
+  }
+ },
+ "models/market_two_zones.py": {
+  "source": "dsesm/08-workshop-pyomo.ipynb",
+  "kind": "executed",
+  "expected": {
+   "base": {
+    "objective": 1260000.0,
+    "dispatch": {
+     "Coal": 35000.0,
+     "Wind": 3000.0,
+     "Gas": 3500.0,
+     "Oil": 0.0,
+     "Hydro": 1150.0
+    },
+    "flow": -500.0,
+    "price": {
+     "South Africa": 60.0,
+     "Mozambique": -0.0
+    }
+   },
+   "unlimited_line_fixed_coal": {
+    "objective": 1287000.0,
+    "dispatch": {
+     "Coal": 34000.0,
+     "Wind": 3000.0,
+     "Gas": 4450.0,
+     "Oil": 0.0,
+     "Hydro": 1200.0
+    },
+    "flow": -550.0,
+    "price": {
+     "South Africa": 60.0,
+     "Mozambique": 60.0
+    }
+   }
+  }
+ },
+ "models/pyomo_small_lp.py": {
+  "source": "dsesm/08-workshop-pyomo.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 30.0,
+   "x": -0.0,
+   "y": 10.0,
+   "shadow_prices": {
+    "c1": 0.0,
+    "c2 + c3": 3.0
+   }
+  }
+ },
+ "models/pypsa_two_countries.py": {
+  "source": "dsesm/09-workshop-pypsa.ipynb",
+  "kind": "executed",
+  "expected": {
+   "base": {
+    "objective": 1381391.2524257351,
+    "dispatch": {
+     "MZ hydro": 1150.0,
+     "SA coal": 35000.0,
+     "SA wind": 3000.0,
+     "SA gas": 1500.0,
+     "SA oil": 2000.0
+    },
+    "flow": -500.0,
+    "emissions": 38063.56172563069,
+    "price": {
+     "SA": 172.41379310344828,
+     "MZ": -0.0
+    }
+   },
+   "line_400_mw": {
+    "objective": 1398632.63173608,
+    "dispatch": {
+     "MZ hydro": 1050.0,
+     "SA coal": 35000.0,
+     "SA wind": 3000.0,
+     "SA gas": 1600.0,
+     "SA oil": 2000.0
+    },
+    "flow": -400.0,
+    "emissions": 38098.044484251375,
+    "price": {
+     "SA": 172.41379310344828,
+     "MZ": -0.0
+    }
+   },
+   "emissions_90_percent": {
+    "objective": 2120621.28493878,
+    "dispatch": {
+     "MZ hydro": 1050.0,
+     "SA coal": 30603.423344947725,
+     "SA wind": 3000.0,
+     "SA gas": 7996.576655052275,
+     "SA oil": -0.0
+    },
+    "flow": -400.0,
+    "emissions": 34288.24003582624,
+    "price": {
+     "SA": 246.95121951219514,
+     "MZ": -0.0
+    },
+    "co2_price": 216.15853658536588
+   },
+   "emissions_85_percent": "infeasible"
+  }
+ },
+ "models/pypsa_two_countries_exercises.py": {
+  "source": "dsesm/09-workshop-pypsa.ipynb",
+  "kind": "executed",
+  "note": "The solution cells of the notebook.",
+  "expected": {
+   "line_outage": {
+    "objective": 1467598.1489774594,
+    "dispatch": {
+     "MZ hydro": 650.0,
+     "SA coal": 35000.0,
+     "SA wind": 3000.0,
+     "SA gas": 2000.0,
+     "SA oil": 2000.0
+    },
+    "flow": 0.0,
+    "emissions": 38235.97551873413,
+    "price": {
+     "SA": 172.41379310344828,
+     "MZ": -0.0
+    }
+   },
+   "double_wind": {
+    "objective": 930770.5627705627,
+    "dispatch": {
+     "MZ hydro": 1050.0,
+     "SA coal": 35000.0,
+     "SA wind": 6000.0,
+     "SA gas": -0.0,
+     "SA oil": 600.0
+    },
+    "flow": -400.0,
+    "emissions": 36506.32034632034,
+    "price": {
+     "SA": 137.14285714285714,
+     "MZ": -0.0
+    }
+   },
+   "nuclear": {
+    "objective": 1246218.8386326318,
+    "dispatch": {
+     "MZ hydro": 1050.0,
+     "SA coal": 35000.0,
+     "SA wind": 3000.0,
+     "SA gas": 600.0,
+     "SA oil": 2000.0,
+     "SA nuclear": 1000.0
+    },
+    "flow": -400.0,
+    "emissions": 37753.21689804448,
+    "price": {
+     "SA": 172.41379310344828,
+     "MZ": -0.0
+    }
+   }
+  }
+ },
+ "models/scigrid_de.py": {
+  "source": "dsesm/09-workshop-pypsa.ipynb",
+  "kind": "executed",
+  "note": "The output of the generators without marginal cost is not unique and not compared. Run of river and storage hydro have the same marginal cost, so that their sum is compared.",
+  "expected": {
+   "objective": 9199288.040444225,
+   "generation_gwh": {
+    "Brown Coal": 215.16695170957405,
+    "Gas": 5.532691375434981,
+    "Geothermal": 0.18480000000000002,
+    "Hard Coal": 185.39091761043233,
+    "Multiple": 0.0,
+    "Nuclear": 176.57472001781576,
+    "Oil": 0.0,
+    "Other": 3.6614296669660353,
+    "Waste": 33.48611317412325
+   },
+   "hydro_gwh": 108.27369203145712,
+   "average_price": 20.77591584893178
+  }
+ },
+ "models/sector_electric_vehicles.py": {
+  "source": "dsesm/12-workshop-pypsa-sector-coupling.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective_bn": 132.60806180636445,
+   "capacity_gw": {
+    "onwind": 115.81812340617022,
+    "offwind": 266.8754551460669,
+    "solar": 589.5769570799146,
+    "battery": 0.0,
+    "electrolysis": 149.77231888098336,
+    "fuel cell": 30.243486099503684,
+    "heat pump": 134.47927351220372,
+    "resistive heater": 0.0,
+    "CHP": 86.86538240187917
+   },
+   "storage_twh": {
+    "hydrogen storage": 50.74107525911264,
+    "heat storage": 13.546203010499358
+   },
+   "link_input_twh": {
+    "electrolysis": 754.6838116127001,
+    "fuel cell": 11.618737548255286,
+    "heat pump": 232.03432096698768,
+    "resistive heater": 0.0,
+    "OCGT": 0.0,
+    "CHP": 27.736682460728776,
+    "EV charger": 227.56257351014273,
+    "V2G": 80.52870201225035
+   }
+  }
+ },
+ "models/sector_exercise_1_hydrogen_store_cost.py": {
+  "source": "dsesm/12-workshop-pypsa-sector-coupling.ipynb",
+  "kind": "derived",
+  "note": "The change was applied to the PyPSA network of the notebook.",
+  "expected": {
+   "objective_bn": 161.17373550764518,
+   "capacity_gw": {
+    "onwind": 41.76600389452429,
+    "offwind": 353.71141192783233,
+    "solar": 675.590231499302,
+    "battery": 0.3266924147211913,
+    "electrolysis": 131.52096946074258,
+    "fuel cell": 3.992236307213317,
+    "heat pump": 154.92196451236808,
+    "resistive heater": 0.0,
+    "CHP": 118.75183443149471
+   },
+   "storage_twh": {
+    "hydrogen storage": 10.475530317867124,
+    "heat storage": 11.71843742454553
+   },
+   "link_input_twh": {
+    "electrolysis": 737.4230209703423,
+    "fuel cell": 0.3992236307213317,
+    "heat pump": 216.613166825633,
+    "resistive heater": 0.0,
+    "OCGT": 0.48499592538565445,
+    "CHP": 99.51500407461387,
+    "EV charger": 208.03673546107774,
+    "V2G": 62.955447768091844
+   }
+  }
+ },
+ "models/sector_exercise_2_ground_heat_pump.py": {
+  "source": "dsesm/12-workshop-pypsa-sector-coupling.ipynb",
+  "kind": "derived",
+  "note": "The change was applied to the PyPSA network of the notebook.",
+  "expected": {
+   "double_cost": {
+    "objective_bn": 127.5258853072896,
+    "capacity_gw": {
+     "onwind": 58.03770549986695,
+     "offwind": 283.56888477364146,
+     "solar": 553.572372601732,
+     "battery": 0.0,
+     "electrolysis": 152.31108085346077,
+     "fuel cell": 16.38232147172261,
+     "heat pump": 9.727524438587666,
+     "resistive heater": 0.0,
+     "CHP": 112.9743340865306,
+     "ground heat pump": 66.53101046128829
+    },
+    "storage_twh": {
+     "hydrogen storage": 38.97608676877979,
+     "heat storage": 11.239530717628954
+    },
+    "link_input_twh": {
+     "electrolysis": 747.8009668380057,
+     "fuel cell": 7.144888444701392,
+     "heat pump": 7.361161148592042,
+     "resistive heater": 0.0,
+     "OCGT": 0.06621483567877902,
+     "CHP": 34.004185494416646,
+     "EV charger": 224.87407042582882,
+     "V2G": 78.1090492363679,
+     "ground heat pump": 161.79850227717282
+    }
+   },
+   "break_even_capital_cost": 255528.87141581162,
+   "break_even_relative_to_air_heat_pump": 10.667953387683195,
+   "gw_below_break_even": 2.761832205453623,
+   "gw_above_break_even": 0.0
+  }
+ },
+ "models/sector_exercise_3_gas_limit.py": {
+  "source": "dsesm/12-workshop-pypsa-sector-coupling.ipynb",
+  "kind": "derived",
+  "note": "The change was applied to the PyPSA network of the notebook.",
+  "expected": {
+   "10_twh": {
+    "objective_bn": 133.34164771250963,
+    "capacity_gw": {
+     "onwind": 149.8088683949216,
+     "offwind": 259.7775993094621,
+     "solar": 580.7639238066762,
+     "battery": 0.0,
+     "electrolysis": 150.33149625286384,
+     "fuel cell": 75.21072811392695,
+     "heat pump": 152.7868741942486,
+     "resistive heater": 0.0,
+     "CHP": 30.447257280962436
+    },
+    "storage_twh": {
+     "hydrogen storage": 57.689589467106806,
+     "heat storage": 16.428535265443784
+    },
+    "link_input_twh": {
+     "electrolysis": 772.586945313654,
+     "fuel cell": 23.25577445387441,
+     "heat pump": 235.13192440509727,
+     "resistive heater": 0.0,
+     "OCGT": 0.0,
+     "CHP": 10.000000000000004,
+     "EV charger": 224.8878717737025,
+     "V2G": 78.12147044945426
+    }
+   },
+   "0_twh": {
+    "objective_bn": 134.32518821077656,
+    "capacity_gw": {
+     "onwind": 152.67738022481132,
+     "offwind": 267.2441972417329,
+     "solar": 570.5494952110466,
+     "battery": 0.0,
+     "electrolysis": 151.68853551325847,
+     "fuel cell": 101.94066159638486,
+     "heat pump": 158.47257760848137,
+     "resistive heater": 0.0,
+     "CHP": 0.0
+    },
+    "storage_twh": {
+     "hydrogen storage": 64.65362858141988,
+     "heat storage": 17.86800537832498
+    },
+    "link_input_twh": {
+     "electrolysis": 786.0732659527906,
+     "fuel cell": 32.02188286931533,
+     "heat pump": 236.94854767724186,
+     "resistive heater": 0.0,
+     "OCGT": 0.0,
+     "CHP": 0.0,
+     "EV charger": 222.26746141227036,
+     "V2G": 75.76310112416529
+    }
+   }
+  }
+ },
+ "models/sector_heat_storage.py": {
+  "source": "dsesm/12-workshop-pypsa-sector-coupling.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective_bn": 128.8844785260334,
+   "capacity_gw": {
+    "onwind": 126.73895393699918,
+    "offwind": 258.18685875941395,
+    "solar": 461.4190181436819,
+    "battery": 66.82596996216402,
+    "electrolysis": 157.60603287312452,
+    "fuel cell": 28.34019069660046,
+    "heat pump": 131.22602591379322,
+    "resistive heater": 0.0,
+    "CHP": 56.7277300701909
+   },
+   "storage_twh": {
+    "hydrogen storage": 47.314235340768825,
+    "heat storage": 15.306387740657309
+   },
+   "link_input_twh": {
+    "electrolysis": 761.2456025771262,
+    "fuel cell": 15.883901675133536,
+    "heat pump": 234.03216793779023,
+    "resistive heater": 0.0,
+    "OCGT": 0.0,
+    "CHP": 19.620158121864097
+   }
+  }
+ },
+ "models/sector_heating.py": {
+  "source": "dsesm/12-workshop-pypsa-sector-coupling.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective_bn": 141.77410438263,
+   "capacity_gw": {
+    "onwind": 82.24330117177254,
+    "offwind": 267.5924969947363,
+    "solar": 500.35246491866667,
+    "battery": 106.74052317826785,
+    "electrolysis": 168.6102696664306,
+    "fuel cell": 11.047769294266438,
+    "heat pump": 85.87901467052566,
+    "resistive heater": 0.0,
+    "CHP": 182.48786854351712
+   },
+   "storage_twh": {
+    "hydrogen storage": 37.79104462711077
+   },
+   "link_input_twh": {
+    "electrolysis": 750.5754532728237,
+    "fuel cell": 8.948304627336286,
+    "heat pump": 235.15354635492884,
+    "resistive heater": 0.0,
+    "OCGT": 0.0,
+    "CHP": 91.34712508742652
+   }
+  }
+ },
+ "models/sector_hydrogen.py": {
+  "source": "dsesm/12-workshop-pypsa-sector-coupling.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective_bn": 108.14729051627836,
+   "capacity_gw": {
+    "onwind": 70.06509388560927,
+    "offwind": 205.04098639891257,
+    "solar": 517.2202829497489,
+    "battery": 102.25146953264328,
+    "electrolysis": 168.54511353998817,
+    "fuel cell": 76.06282997568212
+   },
+   "storage_twh": {
+    "hydrogen storage": 38.61079088753446
+   },
+   "link_input_twh": {
+    "electrolysis": 778.7353978932574,
+    "fuel cell": 27.252268630624023
+   }
+  }
+ }
+}
